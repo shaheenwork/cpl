@@ -140,6 +140,8 @@ class AuthDataSource @Inject constructor(
         Outcome.Failure(AppError.Unauthenticated(error))
     } catch (error: FirebaseAuthInvalidUserException) {
         Outcome.Failure(AppError.Unauthenticated(error))
+    } catch (error: FirebaseNetworkException) {
+        Outcome.Failure(AppError.Network(error))
     } catch (error: FirebaseAuthException) {
         // The project itself is misconfigured rather than the call being wrong: the provider this
         // build needs is switched off in the console. Worth its own code, because it is the one

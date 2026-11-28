@@ -1,5 +1,6 @@
 package com.shnapps.couple.core.firebase
 
+import com.google.firebase.FirebaseNetworkException
 import com.google.firebase.functions.FirebaseFunctions
 import com.google.firebase.functions.FirebaseFunctionsException
 import com.google.firebase.functions.FirebaseFunctionsException.Code
@@ -26,6 +27,8 @@ internal suspend inline fun <T> FirebaseFunctions.callFunction(
     Outcome.Success(parse(result.getData() as? Map<*, *> ?: emptyMap<String, Any>()))
 } catch (cancellation: CancellationException) {
     throw cancellation
+} catch (error: FirebaseNetworkException) {
+    Outcome.Failure(AppError.Network(error))
 } catch (error: FirebaseFunctionsException) {
     Outcome.Failure(error.toAppError())
 } catch (error: Exception) {

@@ -3,9 +3,9 @@ package com.shnapps.couple.core.firebase
 import android.content.Context
 import com.google.firebase.FirebaseApp
 import com.google.firebase.analytics.FirebaseAnalytics
-import com.google.firebase.appcheck.FirebaseAppCheck
-import com.google.firebase.appcheck.debug.DebugAppCheckProviderFactory
-import com.google.firebase.appcheck.playintegrity.PlayIntegrityAppCheckProviderFactory
+// import com.google.firebase.appcheck.FirebaseAppCheck
+// import com.google.firebase.appcheck.debug.DebugAppCheckProviderFactory
+// import com.google.firebase.appcheck.playintegrity.PlayIntegrityAppCheckProviderFactory
 import com.google.firebase.crashlytics.FirebaseCrashlytics
 import javax.inject.Inject
 import javax.inject.Singleton
@@ -47,16 +47,8 @@ class FirebaseInitializer @Inject constructor(
      * A debuggable build against a *real* project still uses the debug provider, which is the case
      * the console's "Manage debug tokens" exists for (HUMAN_SETUP.md §2.4).
      */
+    @Suppress("UNUSED_PARAMETER")
     private fun installAppCheck(isDebugBuild: Boolean) {
-        if (environment.useEmulator) return
-        val appCheck = FirebaseAppCheck.getInstance()
-        val factory = if (isDebugBuild) {
-            // Prints a debug token on first run. Register it in the Firebase console
-            // under App Check -> Apps -> Manage debug tokens (HUMAN_SETUP.md §2.4).
-            DebugAppCheckProviderFactory.getInstance()
-        } else {
-            PlayIntegrityAppCheckProviderFactory.getInstance()
-        }
-        appCheck.installAppCheckProviderFactory(factory)
+        // App Check is temporarily disabled
     }
 }

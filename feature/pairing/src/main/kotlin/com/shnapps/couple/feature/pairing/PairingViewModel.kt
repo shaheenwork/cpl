@@ -188,7 +188,7 @@ private fun AppError.toMessage(): String = when (this) {
         // person reading it is the one who can fix it.
         "sign-in-not-enabled" -> "This build's Firebase project has anonymous sign-in turned off, " +
             "so pairing can't start. Turn it on under Authentication → Sign-in method."
-        else -> "That didn't work. Try again."
+        else -> "That didn't work ($code). Try again."
     }
-    else -> "Something went wrong. Try again."
+    else -> "Something went wrong (${this::class.simpleName}: ${this.cause?.message}). Try again."
 }

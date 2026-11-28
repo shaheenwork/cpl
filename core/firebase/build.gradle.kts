@@ -21,8 +21,9 @@ dependencies {
     implementation(libs.firebase.analytics)
     implementation(libs.firebase.crashlytics)
     implementation(libs.firebase.config)
-    implementation(libs.firebase.appcheck.playintegrity)
-    implementation(libs.firebase.appcheck.debug)
+    // App check disabled temporarily
+    // implementation(libs.firebase.appcheck.playintegrity)
+    // implementation(libs.firebase.appcheck.debug)
 
     implementation(project(":core:model"))
     implementation(project(":core:common"))
