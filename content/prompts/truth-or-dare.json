@@ -1,93 +1,2882 @@
 {
   "game": "TRUTH_OR_DARE",
   "items": [
-    {"id": "tod_t_first_noticed", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What's the first thing you noticed about me?", "options": [], "seconds": null, "category": "communication", "tags": ["confession", "memories"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["comm_tell_me_something"], "excludedByBoundaries": ["comm_flirting"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_liked_more", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "When did you first realise you liked me more than you were letting on?", "options": [], "seconds": null, "category": "communication", "tags": ["confession", "memories"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["comm_confessions"], "excludedByBoundaries": ["comm_confessions"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_small_thing", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What's a small thing I do that makes your day?", "options": [], "seconds": null, "category": "communication", "tags": ["confession", "gratitude"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["comm_compliments"], "excludedByBoundaries": ["comm_flirting"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_unmentioned", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What's your favourite memory of us that you've never mentioned?", "options": [], "seconds": null, "category": "communication", "tags": ["confession", "memories"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["romantic", "talk"], "requiredMutualPreferences": [], "boostedByPreferences": ["comm_secrets"], "excludedByBoundaries": ["comm_confessions"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_our_song", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "Which song reminds you of me, and why that one?", "options": [], "seconds": null, "category": "communication", "tags": ["confession", "music"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["sensory_music"], "excludedByBoundaries": ["sensory_atmosphere", "comm_flirting"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_romantic_plan", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What's the most romantic thing you've wanted to do for me but haven't yet?", "options": [], "seconds": null, "category": "mood", "tags": ["confession", "date"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_romantic"], "excludedByBoundaries": ["mood_gentle"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_first_kiss", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What went through your head the first time we kissed?", "options": [], "seconds": null, "category": "communication", "tags": ["confession", "kissing", "memories"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["comm_confessions"], "excludedByBoundaries": ["comm_confessions"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_never_change", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What's one thing about us you'd never change?", "options": [], "seconds": null, "category": "communication", "tags": ["confession", "gratitude"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["romantic", "talk"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_romantic"], "excludedByBoundaries": ["mood_gentle"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_first_date_nerves", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "Were you nervous on our first date? What gave it away?", "options": [], "seconds": null, "category": "communication", "tags": ["confession", "memories", "date"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["comm_confessions"], "excludedByBoundaries": ["comm_confessions"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_proudest_of_us", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "When have you felt proudest of us as a couple?", "options": [], "seconds": null, "category": "communication", "tags": ["confession", "gratitude"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["romantic", "talk"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_romantic"], "excludedByBoundaries": ["mood_gentle"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_lazy_sunday", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What's your idea of a perfect lazy Sunday with me?", "options": [], "seconds": null, "category": "mood", "tags": ["confession", "morning"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_slow"], "excludedByBoundaries": ["mood_gentle"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_without_realising", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What's the most attractive thing I do without realising it?", "options": [], "seconds": null, "category": "communication", "tags": ["confession", "compliments"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["comm_compliments"], "excludedByBoundaries": ["comm_flirting"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_secret_outfit", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "Which outfit of mine do you secretly love most?", "options": [], "seconds": null, "category": "mood", "tags": ["confession", "secrets"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_flirty"], "excludedByBoundaries": ["mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_distracted", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "When did you last think about kissing me when you should have been doing something else?", "options": [], "seconds": null, "category": "mood", "tags": ["confession", "kissing"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_flirty"], "excludedByBoundaries": ["mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_unsaid_flirt", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What's a flirty line you've thought about saying to me but held back?", "options": [], "seconds": null, "category": "communication", "tags": ["confession", "flirting"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["comm_flirty_conversation"], "excludedByBoundaries": ["comm_flirting"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_best_surprise", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What's your favourite way I've ever surprised you?", "options": [], "seconds": null, "category": "exploration", "tags": ["confession", "surprise"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["explore_being_surprised"], "excludedByBoundaries": ["explore_surprise"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_more_often", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What's one thing you'd love me to do more often?", "options": [], "seconds": null, "category": "communication", "tags": ["confession", "desire"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty", "talk"], "requiredMutualPreferences": [], "boostedByPreferences": ["comm_confessions"], "excludedByBoundaries": ["comm_confessions"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_which_look", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "Which of my looks gets to you most?", "options": [], "seconds": null, "category": "mood", "tags": ["confession", "eyeContact"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_flirty"], "excludedByBoundaries": ["mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_cheekiest_thought", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What's the cheekiest thought you've had about me today?", "options": [], "seconds": null, "category": "mood", "tags": ["confession", "desire"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_flirty"], "excludedByBoundaries": ["mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_want_to_try", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What's something you've wanted to try with me but haven't asked?", "options": [], "seconds": null, "category": "exploration", "tags": ["confession", "novelty", "desire"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["naughty", "experimental"], "requiredMutualPreferences": [], "boostedByPreferences": ["explore_something_new"], "excludedByBoundaries": ["explore_novelty", "comm_confessions"], "noveltyWeight": 0.5, "repeatCooldownDays": 45, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_best_night", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What's your favourite memory of a night we spent together?", "options": [], "seconds": null, "category": "communication", "tags": ["confession", "memories", "desire"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["comm_confessions"], "excludedByBoundaries": ["comm_confessions"], "noveltyWeight": 0.5, "repeatCooldownDays": 45, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_unexpected_place", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "Where's the most unexpected place you've caught yourself thinking about me?", "options": [], "seconds": null, "category": "mood", "tags": ["confession", "desire"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_naughty"], "excludedByBoundaries": ["mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 45, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_whisper_words", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What could I whisper that would make you forget everything else?", "options": [], "seconds": null, "category": "teasing", "tags": ["confession", "whisper", "desire"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_verbal"], "excludedByBoundaries": ["teasing_words"], "noveltyWeight": 0.5, "repeatCooldownDays": 45, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_lead_tonight", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "Tonight, would you rather lead or be led — and why?", "options": [], "seconds": null, "category": "power", "tags": ["confession", "lead", "follow"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["power_take_the_lead"], "excludedByBoundaries": ["power_leading", "power_yielding"], "noveltyWeight": 0.5, "repeatCooldownDays": 45, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_almost_sent", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What's the boldest message you've ever almost sent me?", "options": [], "seconds": null, "category": "communication", "tags": ["confession", "message"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["naughty", "bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["comm_flirty_conversation"], "excludedByBoundaries": ["comm_flirting"], "noveltyWeight": 0.5, "repeatCooldownDays": 45, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_compliment_more", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What compliment about the way you look would you love to hear more?", "options": [], "seconds": null, "category": "communication", "tags": ["confession", "compliments", "desire"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["comm_compliments"], "excludedByBoundaries": ["comm_flirting"], "noveltyWeight": 0.5, "repeatCooldownDays": 45, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_three_words", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "Describe a fantasy of yours in exactly three words.", "options": [], "seconds": null, "category": "communication", "tags": ["confession", "fantasy"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["bold", "talk"], "requiredMutualPreferences": [], "boostedByPreferences": ["comm_fantasies"], "excludedByBoundaries": ["comm_fantasies"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_take_charge", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What's something you'd love me to take over completely, just for tonight?", "options": [], "seconds": null, "category": "power", "tags": ["confession", "power", "follow"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["power_partner_decides"], "excludedByBoundaries": ["power_yielding"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_secret_role", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What role would you secretly love to play for a night?", "options": [], "seconds": null, "category": "roleplay", "tags": ["confession", "roleplay", "secrets"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["roleplay", "bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["roleplay_characters"], "excludedByBoundaries": ["roleplay_characters"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_most_intense", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What's the most intense moment we've shared, and what made it that way?", "options": [], "seconds": null, "category": "mood", "tags": ["confession", "memories", "desire"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_intense"], "excludedByBoundaries": ["mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_rule_for_me", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What rule would you set for me tonight if I promised to follow it?", "options": [], "seconds": null, "category": "power", "tags": ["confession", "power", "instructions"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["power_direct_the_evening"], "excludedByBoundaries": ["power_leading", "power_yielding"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_never_said", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What's something you've been curious about that you've never said out loud?", "options": [], "seconds": null, "category": "exploration", "tags": ["confession", "secrets", "novelty"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["bold", "experimental"], "requiredMutualPreferences": [], "boostedByPreferences": ["explore_shared_curiosity"], "excludedByBoundaries": ["explore_shared_curiosity", "comm_confessions"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_fantasy_most", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What's the fantasy you come back to most often?", "options": [], "seconds": null, "category": "communication", "tags": ["confession", "fantasy", "secrets"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["comm_fantasies"], "excludedByBoundaries": ["comm_fantasies"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_complete_control", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "How would you feel about giving me complete control for one night?", "options": [], "seconds": null, "category": "power", "tags": ["confession", "power", "trust"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["power_give_up_control"], "excludedByBoundaries": ["power_yielding", "power_negotiated"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_never_asked", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What's one thing you'd want me to do that you've never asked for?", "options": [], "seconds": null, "category": "communication", "tags": ["confession", "desire", "secrets"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_intense"], "excludedByBoundaries": ["mood_charged", "comm_confessions"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_only_our_limits", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "If tonight had no limits except ours, what would you want?", "options": [], "seconds": null, "category": "exploration", "tags": ["confession", "desire", "novelty"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold", "experimental"], "requiredMutualPreferences": [], "boostedByPreferences": ["explore_something_new"], "excludedByBoundaries": ["mood_charged", "explore_novelty"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_safe_word", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What safe word would you trust — and what would you want to explore once we had one?", "options": [], "seconds": null, "category": "power", "tags": ["confession", "trust", "power"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold", "experimental"], "requiredMutualPreferences": [], "boostedByPreferences": ["power_negotiated_play"], "excludedByBoundaries": ["power_negotiated"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_most_daring", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What's the most daring thing you've ever wanted us to do?", "options": [], "seconds": null, "category": "exploration", "tags": ["confession", "desire", "adventure"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_intense"], "excludedByBoundaries": ["mood_charged", "explore_novelty"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_new_compliment", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Give me a compliment you've never said before, looking me in the eye.", "options": [], "seconds": null, "category": "communication", "tags": ["dare", "compliments", "eyeContact"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["comm_compliments"], "excludedByBoundaries": ["comm_flirting"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_favourite_day", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Hold my hand and tell me about your favourite day with me.", "options": [], "seconds": null, "category": "mood", "tags": ["dare", "memories", "touch"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_romantic"], "excludedByBoundaries": ["mood_gentle"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_slow_dance", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Slow dance with me for one whole song, no talking.", "options": [], "seconds": null, "category": "sensory", "tags": ["dare", "dancing", "music"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["sensory_music"], "excludedByBoundaries": ["sensory_atmosphere"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_impression", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Do your best impression of me the day we met.", "options": [], "seconds": null, "category": "mood", "tags": ["dare", "laughter", "memories"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_playful"], "excludedByBoundaries": ["mood_gentle"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_two_line_poem", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Write me a two-line poem, right now, and read it aloud.", "options": [], "seconds": null, "category": "communication", "tags": ["dare", "letter", "storytelling"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["comm_compliments"], "excludedByBoundaries": ["comm_flirting"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_shoulder_rub", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Give me a thirty-second shoulder rub. Make it count.", "options": [], "seconds": null, "category": "sensory", "tags": ["dare", "touch"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["sensory_massage"], "excludedByBoundaries": ["sensory_touch"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_grateful", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Tell me three things you're grateful for about us.", "options": [], "seconds": null, "category": "communication", "tags": ["dare", "gratitude"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["romantic", "talk"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_romantic"], "excludedByBoundaries": ["mood_gentle"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_make_me_laugh", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Make me laugh in under a minute. Any means necessary.", "options": [], "seconds": null, "category": "mood", "tags": ["dare", "laughter"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_playful"], "excludedByBoundaries": ["mood_gentle"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_toast_to_us", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Raise a glass of water and make a toast to us.", "options": [], "seconds": null, "category": "mood", "tags": ["dare", "laughter", "gratitude"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["romantic", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_playful"], "excludedByBoundaries": ["mood_gentle"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_eye_contact_minute", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Hold eye contact with me for a full minute without laughing.", "options": [], "seconds": null, "category": "mood", "tags": ["dare", "eyeContact"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_slow"], "excludedByBoundaries": ["mood_gentle"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_hum_our_song", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Hum a song that reminds you of us until I guess it.", "options": [], "seconds": null, "category": "sensory", "tags": ["dare", "music"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["romantic", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": ["sensory_music"], "excludedByBoundaries": ["sensory_atmosphere"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_not_the_lips", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Kiss me somewhere other than my lips.", "options": [], "seconds": null, "category": "mood", "tags": ["dare", "kissing"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_flirty"], "excludedByBoundaries": ["mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_whisper_secret", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Whisper something in my ear you'd never say out loud.", "options": [], "seconds": null, "category": "teasing", "tags": ["dare", "whisper"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_verbal"], "excludedByBoundaries": ["teasing_words"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_stare", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Hold my gaze for sixty seconds without laughing.", "options": [], "seconds": null, "category": "mood", "tags": ["dare", "eyeContact", "game"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_flirty"], "excludedByBoundaries": ["mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_flirty_message", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Send me a flirty message right now, even though I'm right here.", "options": [], "seconds": null, "category": "communication", "tags": ["dare", "message", "flirting"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["comm_flirty_conversation"], "excludedByBoundaries": ["comm_flirting"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_just_met", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Show me how you'd flirt with me if we'd only just met.", "options": [], "seconds": null, "category": "mood", "tags": ["dare", "flirting", "roleplay"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty", "roleplay"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_flirty"], "excludedByBoundaries": ["mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_dance_for_me", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Pick a song and dance for me like nobody's watching.", "options": [], "seconds": null, "category": "sensory", "tags": ["dare", "dancing", "music"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": ["sensory_music"], "excludedByBoundaries": ["sensory_atmosphere", "mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_slowest_kiss", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Give me the slowest kiss you can manage.", "options": [], "seconds": null, "category": "mood", "tags": ["dare", "kissing", "slowBurn"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_flirty"], "excludedByBoundaries": ["mood_charged", "teasing_anticipation"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_date_plan", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Tell me how you'd plan our next date if there were no budget at all.", "options": [], "seconds": null, "category": "communication", "tags": ["dare", "date", "planning"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["romantic", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["comm_flirty_conversation"], "excludedByBoundaries": ["comm_flirting"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_one_thing_off", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Take off one thing you're wearing — you choose what.", "options": [], "seconds": null, "category": "mood", "tags": ["dare", "desire", "game"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_naughty"], "excludedByBoundaries": ["mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 45, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_neck_then_wait", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Kiss my neck for ten seconds, then stop and make me wait.", "options": [], "seconds": null, "category": "teasing", "tags": ["dare", "kissing", "anticipation"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation"], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 45, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_how_it_ends", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Describe, in a whisper, how you'd like tonight to end.", "options": [], "seconds": null, "category": "teasing", "tags": ["dare", "whisper", "desire"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_verbal"], "excludedByBoundaries": ["teasing_words"], "noveltyWeight": 0.5, "repeatCooldownDays": 45, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_lead_me", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Close your eyes and let me lead you anywhere in the room.", "options": [], "seconds": null, "category": "exploration", "tags": ["dare", "trust", "lead"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["explore_trust"], "excludedByBoundaries": ["explore_trust", "power_leading"], "noveltyWeight": 0.5, "repeatCooldownDays": 45, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_five_minute_massage", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Give me a five-minute massage — and I get to set the pace.", "options": [], "seconds": null, "category": "sensory", "tags": ["dare", "massage", "touch"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["romantic", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["sensory_massage"], "excludedByBoundaries": ["sensory_touch"], "noveltyWeight": 0.5, "repeatCooldownDays": 45, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_no_touching", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Tease me for one minute without touching me at all.", "options": [], "seconds": null, "category": "teasing", "tags": ["dare", "teasing", "verbal"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation"], "excludedByBoundaries": ["teasing_anticipation", "teasing_words"], "noveltyWeight": 0.5, "repeatCooldownDays": 45, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_choose_outfit", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Choose what I wear for the rest of the night.", "options": [], "seconds": null, "category": "power", "tags": ["dare", "lead", "desire"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["naughty", "bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["power_direct_the_evening"], "excludedByBoundaries": ["power_leading", "mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 45, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_only_what_i_say", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "For the next five minutes, do only what I tell you.", "options": [], "seconds": null, "category": "power", "tags": ["dare", "power", "instructions"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["power_take_the_lead"], "excludedByBoundaries": ["power_leading", "power_yielding"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_guess_the_kiss", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Put on a blindfold and guess where I'll kiss you next.", "options": [], "seconds": null, "category": "sensory", "tags": ["dare", "blindfold", "kissing"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["mysterious", "bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["sensory_blindfold"], "excludedByBoundaries": ["sensory_blindfold"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_whispered_fantasy", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Tell me one fantasy, in detail, in a whisper.", "options": [], "seconds": null, "category": "communication", "tags": ["dare", "fantasy", "whisper"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["comm_fantasies"], "excludedByBoundaries": ["comm_fantasies", "teasing_words"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_play_a_character", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Play a character I choose for the next ten minutes.", "options": [], "seconds": null, "category": "roleplay", "tags": ["dare", "roleplay", "characters"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["roleplay", "bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["roleplay_characters"], "excludedByBoundaries": ["roleplay_characters"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_one_rule", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Set one rule for me that lasts until the end of the game.", "options": [], "seconds": null, "category": "power", "tags": ["dare", "power", "instructions"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["power_direct_the_evening"], "excludedByBoundaries": ["power_leading", "power_yielding"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_undress_slowly", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Undress me one piece at a time, slower than you think you should.", "options": [], "seconds": null, "category": "mood", "tags": ["dare", "desire", "slowBurn"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["naughty", "bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_intense"], "excludedByBoundaries": ["mood_charged", "teasing_anticipation"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_three_commands", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Give me three commands. I'll follow each one — inside our limits.", "options": [], "seconds": null, "category": "power", "tags": ["dare", "power", "instructions"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["power_negotiated_play"], "excludedByBoundaries": ["power_negotiated", "power_yielding", "power_leading"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_ten_minutes", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Take complete control of the next ten minutes.", "options": [], "seconds": null, "category": "power", "tags": ["dare", "power", "lead"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["power_negotiated_play"], "excludedByBoundaries": ["power_leading", "power_negotiated"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_act_it_out", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Act out the opening scene of a fantasy we've talked about.", "options": [], "seconds": null, "category": "roleplay", "tags": ["dare", "fantasy", "roleplay"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["roleplay", "bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["roleplay_fantasy"], "excludedByBoundaries": ["comm_fantasies", "roleplay_characters"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_blindfolded", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Blindfold me, then do whatever you like for two minutes — inside our limits.", "options": [], "seconds": null, "category": "sensory", "tags": ["dare", "blindfold", "trust"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["sensory_blindfold"], "excludedByBoundaries": ["sensory_blindfold", "power_yielding"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_show_me", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Show me — don't tell me — exactly how you want to be kissed.", "options": [], "seconds": null, "category": "mood", "tags": ["dare", "kissing", "desire"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_intense"], "excludedByBoundaries": ["mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_d_safe_word", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Choose a safe word together, then make the next five minutes the boldest of the night.", "options": [], "seconds": null, "category": "power", "tags": ["dare", "trust", "power"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold", "experimental"], "requiredMutualPreferences": [], "boostedByPreferences": ["power_negotiated_play"], "excludedByBoundaries": ["power_negotiated"], "noveltyWeight": 0.5, "repeatCooldownDays": 60, "status": "published", "locale": "en", "createdAt": "2026-09-22T00:00:00.000Z", "updatedAt": "2026-09-22T00:00:00.000Z"},
-    {"id": "tod_t_what_you_would_never_ask", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What would you ask me for if you knew for certain I would say yes?", "options": [], "seconds": null, "category": "communication", "tags": ["game", "confession", "desire"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["naughty", "talk"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["comm_confessions"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tod_t_the_moment_tonight", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "What was the exact moment tonight that you first wanted this, and what was I doing?", "options": [], "seconds": null, "category": "teasing", "tags": ["game", "teasing", "eyeContact"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["naughty", "bold"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_games"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tod_t_how_you_want_asking", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "Would you rather be told, or asked? Answer honestly, then say why.", "options": [], "seconds": null, "category": "power", "tags": ["game", "instructions", "verbal"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["naughty", "bold"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_instructions", "power_yielding"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tod_d_ask_me_properly", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Ask me out loud for the thing you find hardest to ask for. In plain words.", "options": [], "seconds": null, "category": "communication", "tags": ["game", "verbal", "desire"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["naughty", "bold"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_words"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tod_d_take_your_time", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Do the next thing at half the speed you want to, and do not stop when I ask.", "options": [], "seconds": null, "category": "teasing", "tags": ["game", "slowBurn", "anticipation"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["naughty", "bold"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_anticipation"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tod_d_say_it_while", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Say exactly what you are doing, while you do it, without once tailing off.", "options": [], "seconds": null, "category": "communication", "tags": ["game", "verbal", "whisper"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["bold", "talk"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_words", "mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tod_t_how_far_tonight", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "How far do you want tonight to go, and where exactly would be too far?", "options": [], "seconds": null, "category": "mood", "tags": ["game", "desire", "checkIn"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tod_t_what_you_reread", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "Which one do you go back to when you are on your own, and what happens in it first?", "options": [], "seconds": null, "category": "communication", "tags": ["game", "fantasy", "secrets"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["comm_fantasies"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tod_t_the_night_you_edit", "version": 1, "game": "TRUTH_OR_DARE", "kind": "TRUTH", "text": "Which night of ours do you tell yourself a better version of? What is different in it?", "options": [], "seconds": null, "category": "communication", "tags": ["game", "confession", "memories"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold", "talk"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["comm_confessions"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tod_d_the_next_ten_are_mine", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Hand me the next ten minutes. No questions, no negotiating, and nothing you have not already agreed to.", "options": [], "seconds": null, "category": "power", "tags": ["game", "power", "instructions"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold", "experimental"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["power_negotiated", "teasing_instructions"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tod_d_stop_at_almost", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Take me to almost, then stop and do something else entirely for five minutes.", "options": [], "seconds": null, "category": "teasing", "tags": ["game", "anticipation", "slowBurn"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tod_d_show_me_the_fantasy", "version": 1, "game": "TRUTH_OR_DARE", "kind": "DARE", "text": "Start acting out the fantasy rather than describing it, and keep going until I stop you.", "options": [], "seconds": null, "category": "roleplay", "tags": ["game", "fantasy", "roleplay"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold", "roleplay"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["comm_fantasies", "roleplay_characters"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"}
+    {
+      "id": "tod_t_first_body",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "What was the first part of my body you wanted to touch?",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "confession",
+        "desire"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "romantic",
+        "talk"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_kiss_style",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "How do you actually like to be kissed—slow, hard, or messy?",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "kissing",
+        "desire"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "romantic"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_notice_tonight",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "What did you notice about me tonight that you almost didn't say?",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "confession",
+        "flirting"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "romantic",
+        "talk"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_turn_on_clothes",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "What am I wearing right now that turns you on most?",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "desire",
+        "compliments"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_proud_body",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Which part of your own body are you quietly proud of?",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "vulnerability",
+        "confession"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "romantic",
+        "talk"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_best_kiss",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Where was our best kiss and what made it better?",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "memories",
+        "kissing"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "romantic"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_like_when",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Finish this: I like it when you…",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "desire",
+        "verbal"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "romantic",
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_shy_about",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "What are you still a little shy to ask me for?",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "confession",
+        "vulnerability"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "romantic",
+        "talk"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_slow_kiss",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Kiss me for a full minute without using your hands.",
+      "options": [],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "kissing",
+        "dare"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "romantic"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_neck_only",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Kiss only my neck for sixty seconds. Nowhere else.",
+      "options": [],
+      "seconds": null,
+      "category": "sensory",
+      "tags": [
+        "kissing",
+        "neck",
+        "dare"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "romantic",
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "sensory_touch"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_compliment_body",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Name three specific things about my body you want tonight.",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "compliments",
+        "desire",
+        "dare"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_hold_gaze",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Hold eye contact while you tell me what you want later.",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "eyeContact",
+        "desire",
+        "dare"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "romantic",
+        "mysterious"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_dance_close",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Dance with me for one song with both hands under my shirt.",
+      "options": [],
+      "seconds": null,
+      "category": "sensory",
+      "tags": [
+        "dancing",
+        "touch",
+        "dare"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "romantic"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "sensory_touch"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_whisper_want",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Whisper in my ear exactly how you want to be touched later.",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "whisper",
+        "desire",
+        "dare"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_pin_wall",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Pin me against the wall and kiss me like you mean it for thirty seconds.",
+      "options": [],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "kissing",
+        "power",
+        "dare"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_gentle",
+        "power_leading",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_describe_strip",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Describe, step by step, how you would undress me tonight.",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "undressing",
+        "verbal",
+        "dare"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_fantasy_start",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "What's the first move in a fantasy you've had about us this week?",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "fantasy",
+        "desire"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "talk"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "explore_shared_curiosity",
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_where_touch",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Where do you most want my hands right now?",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "desire",
+        "touch"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_gentle",
+        "sensory_touch"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_undress_order",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "In what order would you want me to take your clothes off?",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "undressing",
+        "desire"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_tease_style",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Do you want to be teased with words, looks, or touch first?",
+      "options": [],
+      "seconds": null,
+      "category": "teasing",
+      "tags": [
+        "teasing",
+        "desire"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_gentle",
+        "teasing_anticipation",
+        "teasing_games"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_public_thought",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Have you ever wanted to touch me somewhere we might get caught?",
+      "options": [],
+      "seconds": null,
+      "category": "exploration",
+      "tags": [
+        "public",
+        "desire",
+        "confession"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "explore_novelty",
+        "explore_public",
+        "explore_shared_curiosity",
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_oral_want",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Do you want my mouth on you tonight—and where?",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "oral",
+        "desire"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "explore_oral_intensity",
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_control_tonight",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Would you rather lead or be led for the next twenty minutes?",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "power",
+        "lead",
+        "follow"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_wet_hard",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Be honest: how turned on are you right now, out of ten?",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "desire",
+        "confession"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_hand_underwear",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Put your hand inside my underwear for one full minute without going further.",
+      "options": [],
+      "seconds": null,
+      "category": "teasing",
+      "tags": [
+        "touch",
+        "teasing",
+        "dare"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "sensory_touch",
+        "teasing_anticipation",
+        "teasing_games"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_strip_one",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Take off one piece of my clothing using only your mouth.",
+      "options": [],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "undressing",
+        "dare"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_grind",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Grind against me fully clothed until one of us says stop.",
+      "options": [],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "desire",
+        "dare"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_dirty_sentence",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Say the dirtiest sentence you can about what you want to do to me.",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "dirty talk",
+        "verbal",
+        "dare"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "teasing_words"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_blindfold_kiss",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Blindfold me and kiss me wherever you want for two minutes.",
+      "options": [],
+      "seconds": null,
+      "category": "sensory",
+      "tags": [
+        "blindfold",
+        "kissing",
+        "dare"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "mysterious",
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "sensory_blindfold",
+        "sensory_touch"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_show_arousal",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Show me how hard or wet you are right now—no words.",
+      "options": [],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "desire",
+        "dare",
+        "visual"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_suck_finger",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Suck my finger like it's my cock for thirty seconds.",
+      "options": [],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "oral",
+        "dare"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "explore_oral_intensity",
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_mark_neck",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Leave a mark on my neck where only I'll see it tomorrow.",
+      "options": [],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "kissing",
+        "marking",
+        "dare"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_blowjob_style",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "How do you want your cock sucked—slow and deep, or fast and messy?",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "oral",
+        "blowjob",
+        "desire"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "explore_oral_intensity",
+        "mood_charged"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_come_where",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Where do you want to come tonight—mouth, face, inside, or on my body?",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "cum play",
+        "desire"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_charged"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_anal_curious",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Have you thought about my fingers or cock in your ass—or yours in mine?",
+      "options": [],
+      "seconds": null,
+      "category": "exploration",
+      "tags": [
+        "anal",
+        "confession",
+        "desire"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "experimental",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "explore_anal",
+        "explore_novelty",
+        "explore_shared_curiosity",
+        "mood_charged"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_spank_want",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Do you want to be spanked, or do the spanking?",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "spanking",
+        "power"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "power_impact",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_edge_like",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Do you like being edged, or do you want to come as soon as you're close?",
+      "options": [],
+      "seconds": null,
+      "category": "teasing",
+      "tags": [
+        "edging",
+        "desire"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "teasing_anticipation",
+        "teasing_edging",
+        "teasing_games"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_watch_masturbate",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Would you rather watch me masturbate or have me watch you?",
+      "options": [],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "masturbation",
+        "visual",
+        "desire"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_rough_gentle",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Tonight do you want it rough, gentle, or switching between both?",
+      "options": [],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "desire",
+        "rough"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_go_down",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Go down on me for five minutes. No hands on my cock or clit unless I ask.",
+      "options": [],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "oral",
+        "dare"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "explore_oral_intensity",
+        "mood_charged"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_strip_tease",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Strip for me one piece at a time. Pose between each piece.",
+      "options": [],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "strip",
+        "nudity",
+        "dare"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_finger_ass",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Put one lubed finger in my ass while you stroke or suck me.",
+      "options": [],
+      "seconds": null,
+      "category": "exploration",
+      "tags": [
+        "anal",
+        "finger",
+        "dare"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "experimental",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "explore_anal",
+        "explore_novelty",
+        "explore_shared_curiosity"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_spank_ten",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Bend me over and give me ten firm spanks. Count them out loud.",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "spanking",
+        "dare"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "power_impact",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_edge_twice",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Edge me twice with your hand or mouth, then stop for thirty seconds each time.",
+      "options": [],
+      "seconds": null,
+      "category": "teasing",
+      "tags": [
+        "edging",
+        "dare",
+        "control"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "teasing_anticipation",
+        "teasing_edging",
+        "teasing_games"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_masturbate_watch",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Masturbate in front of me until you're close. Don't come until I say.",
+      "options": [],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "masturbation",
+        "control",
+        "dare"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_dirty_fuck_talk",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Fuck me and talk dirty the whole time—cock, pussy, cum, how tight I am.",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "dirty talk",
+        "penetration",
+        "dare"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "teasing_words"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_facesit",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Sit on my face and make me eat your pussy until you say stop.",
+      "options": [],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "facesitting",
+        "oral",
+        "dare"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "explore_oral_intensity",
+        "mood_charged"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_hardest_ask",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "What would you ask me for if you knew I'd say yes?",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "confession",
+        "desire"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_charged"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_public_sex",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Would you fuck me in a parked car if we found a quiet spot?",
+      "options": [],
+      "seconds": null,
+      "category": "exploration",
+      "tags": [
+        "public",
+        "penetration",
+        "confession"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "explore_novelty",
+        "explore_public",
+        "explore_shared_curiosity",
+        "mood_charged"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_bondage_want",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Do you want to be tied up, or do the tying?",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "bondage",
+        "power"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_bondage",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_choke_ok",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Is a hand on your throat during sex a yes, a maybe, or a no?",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "choking",
+        "breath play"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_breath",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_cum_face",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Would you come on my face—or let me come on yours?",
+      "options": [],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "facial",
+        "cum play"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_pegging",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Have you wanted to peg me, or be pegged?",
+      "options": [],
+      "seconds": null,
+      "category": "exploration",
+      "tags": [
+        "pegging",
+        "strap-on",
+        "anal"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "experimental",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "explore_anal",
+        "explore_novelty",
+        "explore_shared_curiosity",
+        "mood_charged",
+        "power_negotiated"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_degrade",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Do you want me to say degrading things to you while I fuck you?",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "humiliation",
+        "dirty talk"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "intense",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_humiliation",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding",
+        "teasing_words"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_how_far",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "How far do you want tonight to go—and what is still off limits?",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "checkIn",
+        "desire"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "talk"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_charged"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_throat",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Let me fuck your mouth. Hold still and take what I give you.",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "oral",
+        "throat",
+        "dare"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "explore_oral_intensity",
+        "mood_charged",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_tie_edge",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Tie my wrists. Edge me for ten minutes. I only come when you allow it.",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "bondage",
+        "edging",
+        "dare"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_bondage",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding",
+        "teasing_edging"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_anal_fuck",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Lube up and put your cock or a toy in my ass. Start slow, then harder.",
+      "options": [],
+      "seconds": null,
+      "category": "exploration",
+      "tags": [
+        "anal",
+        "penetration",
+        "dare"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "experimental"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "explore_anal",
+        "explore_novelty",
+        "explore_shared_curiosity",
+        "mood_charged"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_spank_fuck",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Spank my ass until it's red, then fuck me from behind while it's still hot.",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "spanking",
+        "penetration",
+        "dare"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_impact",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_creampie",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Come inside me and watch it drip out. Don't wipe it away yet.",
+      "options": [],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "creampie",
+        "cum play",
+        "dare"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_swallow",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Suck me until I come in your mouth. Swallow all of it.",
+      "options": [],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "oral",
+        "swallow",
+        "dare"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "explore_oral_intensity",
+        "mood_charged"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_hair_pull",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Fuck me from behind and pull my hair hard enough that my back arches.",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "hair pulling",
+        "rough",
+        "dare"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_ask_to_come",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "For the next ten minutes I may not come without asking out loud. Make me ask.",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "orgasm control",
+        "begging",
+        "dare"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_forced_second",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Make me come, then keep going through the sensitivity until I come again or beg you to stop.",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "forced orgasm",
+        "overstimulation",
+        "dare"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_public_hand",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "In a semi-private place, put your hand in my underwear and stroke me for two minutes while we talk normally.",
+      "options": [],
+      "seconds": null,
+      "category": "exploration",
+      "tags": [
+        "public",
+        "touch",
+        "dare"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "explore_novelty",
+        "explore_public",
+        "explore_shared_curiosity",
+        "mood_charged",
+        "sensory_touch"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_rimjob",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Do you want my tongue in your ass—or yours in mine?",
+      "options": [],
+      "seconds": null,
+      "category": "exploration",
+      "tags": [
+        "rimjob",
+        "anal"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "intense",
+        "experimental"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "explore_anal",
+        "explore_novelty",
+        "explore_oral_intensity",
+        "explore_shared_curiosity",
+        "mood_charged",
+        "power_negotiated"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_watersports",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Is piss play on the table for us, or hard no?",
+      "options": [],
+      "seconds": null,
+      "category": "exploration",
+      "tags": [
+        "watersports",
+        "piss"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "intense",
+        "experimental"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "explore_fluid",
+        "explore_novelty",
+        "explore_shared_curiosity",
+        "mood_charged",
+        "power_negotiated"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_fisting",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Have you ever wanted a whole hand inside you—or to put one inside me?",
+      "options": [],
+      "seconds": null,
+      "category": "exploration",
+      "tags": [
+        "fisting",
+        "anal"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "intense",
+        "experimental"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "explore_anal",
+        "explore_novelty",
+        "explore_shared_curiosity",
+        "mood_charged",
+        "power_negotiated"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_hour_tied",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Could you stay tied up for an hour while I edge you every ten minutes?",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "bondage",
+        "edging",
+        "endurance"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "intense",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_bondage",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding",
+        "teasing_edging"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_degrade_self",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Would you say degrading things about yourself out loud while I fuck you?",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "humiliation",
+        "verbal"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "intense",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_charged",
+        "power_humiliation",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_protocol",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "Would you follow a set of rules from me for the rest of the night with no negotiation mid-way?",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "power exchange",
+        "protocol"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "intense",
+        "experimental"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_t_never_asked",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "TRUTH",
+      "text": "What is the one thing you've wanted for a long time and never asked for?",
+      "options": [],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "confession",
+        "desire",
+        "secrets"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "intense",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_charged",
+        "power_negotiated"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_rimjob",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Get behind me, spread my cheeks, and tongue-fuck my ass for five minutes.",
+      "options": [],
+      "seconds": null,
+      "category": "exploration",
+      "tags": [
+        "rimjob",
+        "anal",
+        "dare"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "intense",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "explore_anal",
+        "explore_novelty",
+        "explore_oral_intensity",
+        "explore_shared_curiosity",
+        "mood_charged",
+        "power_negotiated"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_facial",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Come on my face. Make me stay still, then lick what I can reach.",
+      "options": [],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "facial",
+        "cum play",
+        "dare"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "intense",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_negotiated"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_belt",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Use a belt on my ass. Make me count. Fuck me while the sting is still there.",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "whipping",
+        "impact",
+        "dare"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "intense",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_impact",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_clamps",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Put clamps or clothespins on my nipples. Fuck me with them on. Remove only when I come.",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "nipple clamps",
+        "pain",
+        "dare"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "intense",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_ten_edges",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Edge me ten times. I only come if you decide after the tenth.",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "orgasm denial",
+        "edging",
+        "dare"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "intense",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding",
+        "teasing_edging"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_choke_fuck",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Fuck me with your hand on my throat. Firm pressure. Release if I tap.",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "choking",
+        "breath play",
+        "dare"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "intense",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_breath",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_peg",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "Put on the strap-on and fuck my ass. You set the pace. I thank you.",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "pegging",
+        "strap-on",
+        "dare"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "intense",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "explore_anal",
+        "mood_charged",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_degrade_say",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "While you fuck me, make me say three degrading things about how much I need your cock.",
+      "options": [],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "humiliation",
+        "dirty talk",
+        "dare"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "intense",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_humiliation",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding",
+        "teasing_words"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "tod_d_piss_shower",
+      "version": 1,
+      "game": "TRUTH_OR_DARE",
+      "kind": "DARE",
+      "text": "In the shower, piss on me—or let me piss on you. Stay still and take it.",
+      "options": [],
+      "seconds": null,
+      "category": "exploration",
+      "tags": [
+        "watersports",
+        "piss",
+        "dare"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "intense",
+        "experimental"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "explore_fluid",
+        "explore_novelty",
+        "explore_shared_curiosity",
+        "mood_charged",
+        "power_negotiated"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    }
   ]
 }

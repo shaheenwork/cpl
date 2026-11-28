@@ -1,79 +1,733 @@
 {
   "pack": "TEASE",
   "items": [
-    {"id": "tease_almost_kiss", "version": 1, "title": "The Almost Kiss", "subtitle": "Stop just short.", "body": "Lean in as if to kiss them and stop a breath away. Hold it for five seconds, smile, and walk off to make them a cup of tea.", "pack": "TEASE", "category": "teasing", "tags": ["teasing", "kissing", "anticipation"], "intensity": 1, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 2, "moods": ["romantic", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation"], "excludedByBoundaries": ["teasing_anticipation"], "chapterKinds": ["WARM_UP", "TEASE"], "noveltyWeight": 0.4, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_guess_the_song", "version": 1, "title": "Guess the Song", "subtitle": "Hum it close.", "body": "Hum a song that reminds you of them, close to their ear. They get three guesses. Each wrong guess, you hum a little closer.", "pack": "TEASE", "category": "teasing", "tags": ["music", "whisper", "game"], "intensity": 1, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 5, "moods": ["romantic", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": ["sensory_music", "teasing_playful_challenges"], "excludedByBoundaries": ["sensory_atmosphere", "teasing_games"], "chapterKinds": ["WARM_UP", "TEASE"], "noveltyWeight": 0.4, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_secret_smile", "version": 1, "title": "Secret Smile", "subtitle": "Don't tell them why.", "body": "Smile at them for no reason, every time they look over, for the next half hour. Never explain. Deny everything.", "pack": "TEASE", "category": "teasing", "tags": ["teasing", "laughter"], "intensity": 1, "modes": ["TOGETHER", "APART"], "interactionType": "CHALLENGE", "durationMin": 2, "moods": ["mysterious", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_mysterious"], "excludedByBoundaries": ["mood_unpredictable"], "chapterKinds": ["WARM_UP", "WILDCARD"], "noveltyWeight": 0.4, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_tomorrow_hint", "version": 1, "title": "A Hint About Tomorrow", "subtitle": "Only a hint.", "body": "Tell them you have something planned for tomorrow. Give them one hint. Refuse every follow-up question with a kiss.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "surprise"], "intensity": 1, "modes": ["TOGETHER", "APART"], "interactionType": "REVEAL", "durationMin": 3, "moods": ["mysterious", "romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_delayed_reveal"], "excludedByBoundaries": ["teasing_anticipation"], "chapterKinds": ["TEASE", "WARM_UP"], "noveltyWeight": 0.4, "repeatCooldownDays": 30, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_countdown_text", "version": 1, "title": "Countdown", "subtitle": "Only numbers.", "body": "Text them a single number every hour until you next see them, counting down. No context. Let them work it out.", "pack": "TEASE", "category": "teasing", "tags": ["countdown", "message", "anticipation"], "intensity": 1, "modes": ["APART"], "interactionType": "MESSAGE", "durationMin": 2, "moods": ["mysterious", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_countdown"], "excludedByBoundaries": ["teasing_anticipation"], "chapterKinds": ["TEASE", "WARM_UP"], "noveltyWeight": 0.4, "repeatCooldownDays": 14, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_maybe_later", "version": 1, "title": "Maybe Later", "subtitle": "The most annoying words.", "body": "Next time they reach for a kiss, say 'maybe later' with a straight face. Keep them waiting exactly as long as you can stand it.", "pack": "TEASE", "category": "teasing", "tags": ["teasing", "anticipation", "kissing"], "intensity": 1, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 5, "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation", "mood_playful"], "excludedByBoundaries": ["teasing_anticipation", "mood_gentle"], "chapterKinds": ["TEASE"], "noveltyWeight": 0.4, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_envelope", "version": 1, "title": "The Envelope", "subtitle": "Open it later.", "body": "Write them a short note, seal it, and hand it over with one rule: they cannot open it until tomorrow morning.", "pack": "TEASE", "category": "teasing", "tags": ["letter", "anticipation", "surprise"], "intensity": 1, "modes": ["TOGETHER"], "interactionType": "REVEAL", "durationMin": 5, "moods": ["romantic", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_delayed_reveal"], "excludedByBoundaries": ["teasing_anticipation"], "chapterKinds": ["TEASE", "FINALE"], "noveltyWeight": 0.4, "repeatCooldownDays": 30, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_ringing_hint", "version": 1, "title": "Two-Line Riddle", "subtitle": "What are you planning?", "body": "Send them a two-line riddle about something you have planned for the two of you. They get one guess per hour.", "pack": "TEASE", "category": "teasing", "tags": ["game", "anticipation", "message"], "intensity": 1, "modes": ["APART"], "interactionType": "MESSAGE", "durationMin": 5, "moods": ["mysterious", "talk"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_delayed_reveal", "teasing_playful_challenges"], "excludedByBoundaries": ["teasing_anticipation", "teasing_games"], "chapterKinds": ["TEASE", "CURIOSITY"], "noveltyWeight": 0.4, "repeatCooldownDays": 14, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_hide_and_seek_kiss", "version": 1, "title": "Seek and Find", "subtitle": "A kiss for the finder.", "body": "Hide somewhere in the room with a kiss as the prize. You are allowed to hum to help. They are allowed to cheat.", "pack": "TEASE", "category": "teasing", "tags": ["game", "laughter", "kissing"], "intensity": 1, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 5, "moods": ["unpredictable", "romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_playful_challenges", "mood_playful"], "excludedByBoundaries": ["teasing_games", "mood_gentle"], "chapterKinds": ["WILDCARD", "CHALLENGE"], "noveltyWeight": 0.4, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_compliment_withheld", "version": 1, "title": "The Withheld Compliment", "subtitle": "They have to earn the end.", "body": "Start a compliment, 'The thing I find most irresistible about you is...', and stop. They have to earn the ending.", "pack": "TEASE", "category": "teasing", "tags": ["verbal", "compliments", "anticipation"], "intensity": 1, "modes": ["TOGETHER", "APART"], "interactionType": "CHALLENGE", "durationMin": 3, "moods": ["naughty", "romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_verbal", "comm_compliments"], "excludedByBoundaries": ["teasing_words", "comm_flirting"], "chapterKinds": ["TEASE", "WARM_UP"], "noveltyWeight": 0.4, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_playlist_tease", "version": 1, "title": "Track Three", "subtitle": "From the top, no skipping.", "body": "Send them a five-song playlist to play from the top, no skipping. Track three is a message. Do not tell them which part.", "pack": "TEASE", "category": "teasing", "tags": ["music", "surprise", "anticipation"], "intensity": 1, "modes": ["APART"], "interactionType": "SURPRISE", "durationMin": 20, "moods": ["mysterious", "romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["sensory_music", "teasing_delayed_reveal"], "excludedByBoundaries": ["sensory_atmosphere", "teasing_anticipation"], "chapterKinds": ["TEASE", "FINALE"], "noveltyWeight": 0.4, "repeatCooldownDays": 30, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_slow_reply", "version": 1, "title": "Slow Reply", "subtitle": "Make them wait for it.", "body": "For the next half hour, reply to their messages a little slower each time, and a little sweeter. Let the waiting do the flirting.", "pack": "TEASE", "category": "teasing", "tags": ["teasing", "message", "slowBurn"], "intensity": 1, "modes": ["APART"], "interactionType": "MESSAGE", "durationMin": 30, "moods": ["unpredictable", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation"], "excludedByBoundaries": ["teasing_anticipation"], "chapterKinds": ["TEASE", "WILDCARD"], "noveltyWeight": 0.4, "repeatCooldownDays": 14, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_near_miss", "version": 1, "title": "Near Miss", "subtitle": "Almost. Not yet.", "body": "For the next ten minutes, let your hand almost touch theirs, and never quite. Pretend it is an accident every time.", "pack": "TEASE", "category": "teasing", "tags": ["touch", "anticipation", "slowBurn"], "intensity": 2, "modes": ["TOGETHER"], "interactionType": "SENSORY", "durationMin": 10, "moods": ["naughty", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation"], "excludedByBoundaries": ["teasing_anticipation", "sensory_touch"], "chapterKinds": ["TEASE"], "noveltyWeight": 0.5, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_the_rumour", "version": 1, "title": "A Rumour About You", "subtitle": "Made up, flattering, specific.", "body": "Invent a flattering, slightly scandalous rumour about them and deliver it like the best gossip you have ever heard.", "pack": "TEASE", "category": "teasing", "tags": ["verbal", "laughter", "storytelling"], "intensity": 2, "modes": ["TOGETHER", "APART"], "interactionType": "CONVERSATION", "durationMin": 3, "moods": ["unpredictable", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_verbal", "comm_storytelling"], "excludedByBoundaries": ["teasing_words", "comm_fantasies"], "chapterKinds": ["WILDCARD", "TEASE"], "noveltyWeight": 0.5, "repeatCooldownDays": 14, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_one_clue", "version": 1, "title": "One Clue a Day", "subtitle": "Something is coming.", "body": "Tell them something is coming this week. Give them one clue a day. The last clue arrives with the thing itself.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "surprise", "planning"], "intensity": 2, "modes": ["TOGETHER", "APART"], "interactionType": "REVEAL", "durationMin": 3, "moods": ["mysterious", "romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_delayed_reveal", "explore_being_surprised"], "excludedByBoundaries": ["teasing_anticipation", "explore_surprise"], "chapterKinds": ["TEASE", "CURIOSITY"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_tell_me_later", "version": 1, "title": "Tell You Later", "subtitle": "The four worst words.", "body": "Say 'I will tell you later what I was just thinking about you', and then don't, until they have asked at least three times.", "pack": "TEASE", "category": "teasing", "tags": ["verbal", "anticipation"], "intensity": 2, "modes": ["TOGETHER", "APART"], "interactionType": "CHALLENGE", "durationMin": 2, "moods": ["naughty", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_verbal", "teasing_delayed_reveal"], "excludedByBoundaries": ["teasing_words", "teasing_anticipation"], "chapterKinds": ["TEASE", "WILDCARD"], "noveltyWeight": 0.5, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_wrong_answer_kiss", "version": 1, "title": "Wrong Answer", "subtitle": "Every wrong answer costs a kiss.", "body": "Ask them five questions about you. Every wrong answer costs them a kiss, delivered wherever you point.", "pack": "TEASE", "category": "teasing", "tags": ["game", "kissing", "prediction"], "intensity": 2, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 8, "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_playful_challenges", "mood_flirty"], "excludedByBoundaries": ["teasing_games", "mood_charged"], "chapterKinds": ["CHALLENGE", "TEASE"], "noveltyWeight": 0.5, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_the_pause", "version": 1, "title": "The Pause", "subtitle": "Right in the middle.", "body": "In the middle of a kiss, pull back and ask them something completely mundane, like what they want for breakfast. Wait for the answer. Then carry on.", "pack": "TEASE", "category": "teasing", "tags": ["kissing", "teasing", "laughter"], "intensity": 2, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 3, "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation", "mood_playful"], "excludedByBoundaries": ["teasing_anticipation", "mood_gentle"], "chapterKinds": ["TEASE", "WILDCARD"], "noveltyWeight": 0.5, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_read_receipt", "version": 1, "title": "Seen", "subtitle": "Let them wonder.", "body": "Send them a message that just says 'I've been thinking about you. A lot.' Do not answer their reply for twenty minutes.", "pack": "TEASE", "category": "teasing", "tags": ["message", "anticipation", "desire"], "intensity": 2, "modes": ["APART"], "interactionType": "MESSAGE", "durationMin": 20, "moods": ["naughty", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation", "mood_flirty"], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "chapterKinds": ["TEASE"], "noveltyWeight": 0.5, "repeatCooldownDays": 14, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_rules_of_touch", "version": 1, "title": "One Place Only", "subtitle": "Choose carefully.", "body": "Choose the one place they are allowed to touch you for the next five minutes. You may change your mind whenever you like.", "pack": "TEASE", "category": "teasing", "tags": ["touch", "power", "anticipation"], "intensity": 2, "modes": ["TOGETHER"], "interactionType": "CONTROL", "durationMin": 5, "moods": ["naughty", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["power_take_the_lead", "teasing_anticipation"], "excludedByBoundaries": ["power_leading", "teasing_anticipation", "sensory_touch"], "chapterKinds": ["CONTROL", "TEASE"], "noveltyWeight": 0.5, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_the_note_in_their_pocket", "version": 1, "title": "Pocket Note", "subtitle": "Found later.", "body": "Slip a note somewhere they will find it later today: a pocket, a bag, under their phone. One line, unsigned, unmistakably yours.", "pack": "TEASE", "category": "teasing", "tags": ["letter", "surprise", "anticipation"], "intensity": 2, "modes": ["TOGETHER"], "interactionType": "SURPRISE", "durationMin": 3, "moods": ["mysterious", "romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_delayed_reveal", "explore_being_surprised"], "excludedByBoundaries": ["teasing_anticipation", "explore_surprise"], "chapterKinds": ["WILDCARD", "TEASE"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_teasing_questions", "version": 1, "title": "Leading Questions", "subtitle": "Answer only yes or no.", "body": "Ask them five leading questions about what they want tonight. They may only answer yes or no, and you may only look pleased.", "pack": "TEASE", "category": "teasing", "tags": ["verbal", "desire", "game"], "intensity": 2, "modes": ["TOGETHER", "APART"], "interactionType": "CONVERSATION", "durationMin": 5, "moods": ["naughty", "talk"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_verbal", "mood_flirty"], "excludedByBoundaries": ["teasing_words", "mood_charged"], "chapterKinds": ["CURIOSITY", "TEASE"], "noveltyWeight": 0.5, "repeatCooldownDays": 14, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_dress_hint", "version": 1, "title": "What I'm Wearing Later", "subtitle": "One detail only.", "body": "Tell them one detail of what you will be wearing when you next see them. One detail. Let their imagination do the rest.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "message", "desire"], "intensity": 2, "modes": ["APART"], "interactionType": "MESSAGE", "durationMin": 2, "moods": ["naughty", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation", "mood_flirty"], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "chapterKinds": ["TEASE", "FINALE"], "noveltyWeight": 0.5, "repeatCooldownDays": 14, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_slow_goodnight", "version": 1, "title": "Slow Goodnight", "subtitle": "Longest goodnight ever.", "body": "Say goodnight to them in six separate messages, each a little more reluctant to end the conversation than the last.", "pack": "TEASE", "category": "teasing", "tags": ["bedtime", "message", "slowBurn"], "intensity": 2, "modes": ["APART"], "interactionType": "MESSAGE", "durationMin": 10, "moods": ["romantic", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation", "mood_romantic"], "excludedByBoundaries": ["teasing_anticipation", "mood_gentle"], "chapterKinds": ["FINALE", "TEASE"], "noveltyWeight": 0.5, "repeatCooldownDays": 14, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_look_dont_touch", "version": 1, "title": "Look, Don't Touch", "subtitle": "Two minutes. Hands behind the back.", "body": "They keep their hands behind their back for two minutes while you get as close as you like without touching. Then trade places.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "touch", "slowBurn"], "intensity": 3, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 5, "moods": ["naughty", "bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation", "mood_naughty"], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "chapterKinds": ["TEASE", "CHALLENGE"], "noveltyWeight": 0.6, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_whispered_plan", "version": 1, "title": "Whispered Plan", "subtitle": "Say it where only they hear.", "body": "Whisper one thing you intend to do to them later, then carry on as if nothing was said. Refuse to repeat it.", "pack": "TEASE", "category": "teasing", "tags": ["whisper", "anticipation", "desire"], "intensity": 3, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 2, "moods": ["naughty", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_verbal", "teasing_anticipation"], "excludedByBoundaries": ["teasing_words", "teasing_anticipation"], "chapterKinds": ["TEASE", "FINALE"], "noveltyWeight": 0.6, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_secret_task", "version": 1, "title": "Their Secret Task", "subtitle": "Complete it before midnight.", "body": "Give them one small, private task to complete for you before midnight, written on a folded note. They do not get to ask why.", "pack": "TEASE", "category": "teasing", "tags": ["secrets", "instructions", "game"], "intensity": 3, "modes": ["TOGETHER"], "interactionType": "CONTROL", "durationMin": 5, "moods": ["naughty", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_secret_instructions"], "excludedByBoundaries": ["teasing_instructions"], "chapterKinds": ["CONTROL", "WILDCARD"], "noveltyWeight": 0.6, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_mirror_game", "version": 1, "title": "Mirror Game", "subtitle": "Copy everything.", "body": "Face each other. For three minutes they must copy every move you make, slowly. Make it as difficult to keep a straight face as you can.", "pack": "TEASE", "category": "teasing", "tags": ["game", "eyeContact", "laughter"], "intensity": 3, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 3, "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_playful_challenges", "power_take_the_lead"], "excludedByBoundaries": ["teasing_games", "power_leading"], "chapterKinds": ["CHALLENGE", "TEASE"], "noveltyWeight": 0.6, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_by_text", "version": 1, "title": "Five Messages", "subtitle": "Each bolder than the last.", "body": "Send five messages over the next half hour. Each one hints at what you want next time a little more boldly than the one before.", "pack": "TEASE", "category": "teasing", "tags": ["message", "anticipation", "desire"], "intensity": 3, "modes": ["APART"], "interactionType": "MESSAGE", "durationMin": 30, "moods": ["naughty", "bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_verbal", "mood_naughty"], "excludedByBoundaries": ["teasing_words", "mood_charged"], "chapterKinds": ["TEASE", "FINALE"], "noveltyWeight": 0.6, "repeatCooldownDays": 14, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_stop_and_start", "version": 1, "title": "Stop and Start", "subtitle": "You call it.", "body": "Kiss them, and every ten seconds say 'stop'. Wait until they lean in again before you say 'go'.", "pack": "TEASE", "category": "teasing", "tags": ["kissing", "anticipation", "power"], "intensity": 3, "modes": ["TOGETHER"], "interactionType": "CONTROL", "durationMin": 5, "moods": ["naughty", "bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation", "power_take_the_lead"], "excludedByBoundaries": ["teasing_anticipation", "power_leading"], "chapterKinds": ["CONTROL", "FINALE"], "noveltyWeight": 0.6, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_dessert_first", "version": 1, "title": "Dessert First", "subtitle": "Taste, slowly.", "body": "Share something sweet, one bite at a time, fed to each other. Nobody is allowed to use their own hands.", "pack": "TEASE", "category": "teasing", "tags": ["taste", "touch", "slowBurn"], "intensity": 3, "modes": ["TOGETHER"], "interactionType": "SENSORY", "durationMin": 10, "moods": ["naughty", "romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_naughty", "sensory_texture"], "excludedByBoundaries": ["mood_charged", "sensory_touch"], "chapterKinds": ["TEASE", "FINALE"], "noveltyWeight": 0.6, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_just_the_neck", "version": 1, "title": "Just There", "subtitle": "Nowhere else.", "body": "Kiss them only along their neck and shoulders for two minutes. Anywhere else is off limits, however much they complain.", "pack": "TEASE", "category": "teasing", "tags": ["kissing", "slowBurn", "anticipation"], "intensity": 3, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 3, "moods": ["naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation", "mood_naughty"], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "chapterKinds": ["TEASE", "FINALE"], "noveltyWeight": 0.6, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_delayed_photo", "version": 1, "title": "The Blurred Photo", "subtitle": "Detail comes later.", "body": "Send them a photo taken slightly out of focus with the caption 'the clear one comes later'. Keep your promise, eventually.", "pack": "TEASE", "category": "teasing", "tags": ["photo", "anticipation", "surprise"], "intensity": 3, "modes": ["APART"], "interactionType": "MESSAGE", "durationMin": 3, "moods": ["naughty", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_delayed_reveal", "mood_naughty"], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "chapterKinds": ["TEASE", "WILDCARD"], "noveltyWeight": 0.6, "repeatCooldownDays": 14, "requiresMedia": "PHOTO", "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_the_interrupted_sentence", "version": 1, "title": "Unfinished Sentence", "subtitle": "Stop mid-way.", "body": "Tell them, very close to their ear, 'I keep imagining you...' and stop there. Change the subject. Finish it when you decide.", "pack": "TEASE", "category": "teasing", "tags": ["whisper", "verbal", "anticipation"], "intensity": 3, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 2, "moods": ["naughty", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_verbal"], "excludedByBoundaries": ["teasing_words"], "chapterKinds": ["TEASE"], "noveltyWeight": 0.6, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_hands_off_dance", "version": 1, "title": "Hands-Off Dance", "subtitle": "Close, never touching.", "body": "Dance to one song as close to each other as possible without touching at all. The first to give in chooses the next song.", "pack": "TEASE", "category": "teasing", "tags": ["dancing", "music", "anticipation"], "intensity": 3, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 5, "moods": ["naughty", "romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["sensory_music", "teasing_anticipation"], "excludedByBoundaries": ["sensory_atmosphere", "teasing_anticipation"], "chapterKinds": ["TEASE", "CHALLENGE"], "noveltyWeight": 0.6, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_the_rain_check", "version": 1, "title": "Rain Check", "subtitle": "Promise, then wait.", "body": "Promise them something specific and a little bold, then call a rain check. Name the day you will make good on it.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "planning", "desire"], "intensity": 3, "modes": ["TOGETHER", "APART"], "interactionType": "REVEAL", "durationMin": 2, "moods": ["naughty", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_delayed_reveal", "mood_naughty"], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "chapterKinds": ["TEASE", "YOUR_CHOICE"], "noveltyWeight": 0.6, "repeatCooldownDays": 30, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_the_long_way", "version": 1, "title": "The Long Way Round", "subtitle": "No shortcuts allowed.", "body": "Take twice as long as you want to over every kiss for the next ten minutes. If they try to hurry, start again from the beginning.", "pack": "TEASE", "category": "teasing", "tags": ["slowBurn", "kissing", "power"], "intensity": 4, "modes": ["TOGETHER"], "interactionType": "CONTROL", "durationMin": 10, "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation", "mood_intense"], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "chapterKinds": ["TEASE", "FINALE"], "noveltyWeight": 0.7, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_sealed_orders", "version": 1, "title": "Sealed Instructions", "subtitle": "Opened on your signal.", "body": "Write three sealed notes with one instruction each. They open one whenever you tap the table, and follow it, within the limits you both agreed.", "pack": "TEASE", "category": "teasing", "tags": ["instructions", "secrets", "game"], "intensity": 4, "modes": ["TOGETHER"], "interactionType": "CONTROL", "durationMin": 15, "moods": ["bold", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_secret_instructions", "power_follow_instructions"], "excludedByBoundaries": ["teasing_instructions", "power_yielding"], "chapterKinds": ["CONTROL", "WILDCARD"], "noveltyWeight": 0.7, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_and_deny", "version": 1, "title": "Not Yet", "subtitle": "Their favourite words, by the end.", "body": "Every time they reach for you in the next five minutes, the answer is 'not yet'. Make each 'not yet' more convincing than the last.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "power", "slowBurn"], "intensity": 4, "modes": ["TOGETHER"], "interactionType": "CONTROL", "durationMin": 5, "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation", "power_take_the_lead"], "excludedByBoundaries": ["teasing_anticipation", "power_leading"], "chapterKinds": ["CONTROL", "TEASE"], "noveltyWeight": 0.7, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_dinner_signal", "version": 1, "title": "The Signal", "subtitle": "Agree it now. Use it later.", "body": "Agree on a small signal, a touch or a word, that means 'take me home now'. Use it once this week, somewhere ordinary.", "pack": "TEASE", "category": "teasing", "tags": ["secrets", "anticipation", "game"], "intensity": 4, "modes": ["TOGETHER", "APART"], "interactionType": "CHALLENGE", "durationMin": 2, "moods": ["bold", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation", "mood_intense"], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "chapterKinds": ["WILDCARD", "TEASE"], "noveltyWeight": 0.7, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_describe_then_wait", "version": 1, "title": "Describe, Then Wait", "subtitle": "Words first. Everything else later.", "body": "Describe, in a low voice, exactly what you are going to do next. Then make them wait a full minute before you do any of it.", "pack": "TEASE", "category": "teasing", "tags": ["verbal", "anticipation", "whisper"], "intensity": 4, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 5, "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_verbal", "teasing_anticipation"], "excludedByBoundaries": ["teasing_words", "teasing_anticipation"], "chapterKinds": ["TEASE", "FINALE"], "noveltyWeight": 0.7, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_remote_tease", "version": 1, "title": "Remote Tease", "subtitle": "They can't do anything about it.", "body": "While they are busy, send them one message so bold they have to put their phone face-down for a minute. Say nothing else.", "pack": "TEASE", "category": "teasing", "tags": ["message", "desire", "teasing"], "intensity": 4, "modes": ["APART"], "interactionType": "MESSAGE", "durationMin": 2, "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_verbal", "mood_intense"], "excludedByBoundaries": ["teasing_words", "mood_charged"], "chapterKinds": ["TEASE", "WILDCARD"], "noveltyWeight": 0.7, "repeatCooldownDays": 14, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_the_slow_reveal", "version": 1, "title": "Slow Reveal", "subtitle": "One layer at a time.", "body": "Reveal one thing you have been saving for them, a word, an outfit, a plan, one piece at a time, with a pause they cannot rush.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "surprise", "slowBurn"], "intensity": 4, "modes": ["TOGETHER"], "interactionType": "REVEAL", "durationMin": 8, "moods": ["bold", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_delayed_reveal", "mood_intense"], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "chapterKinds": ["TEASE", "FINALE"], "noveltyWeight": 0.7, "repeatCooldownDays": 30, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_countdown_to_you", "version": 1, "title": "Hours Until You", "subtitle": "Every message, closer.", "body": "On the day you will see each other, send a message every two hours describing a little more of what happens when you do.", "pack": "TEASE", "category": "teasing", "tags": ["countdown", "anticipation", "message"], "intensity": 4, "modes": ["APART"], "interactionType": "MESSAGE", "durationMin": 5, "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_countdown", "mood_intense"], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "chapterKinds": ["TEASE", "FINALE"], "noveltyWeight": 0.7, "repeatCooldownDays": 14, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_hands_tied_by_words", "version": 1, "title": "Hands to Yourself", "subtitle": "Words only.", "body": "For five minutes they may not touch you, and you may only tell them what you would be doing if they could.", "pack": "TEASE", "category": "teasing", "tags": ["verbal", "anticipation"], "intensity": 4, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 5, "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_verbal", "teasing_anticipation"], "excludedByBoundaries": ["teasing_words", "teasing_anticipation"], "chapterKinds": ["TEASE", "CHALLENGE"], "noveltyWeight": 0.7, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_pick_a_card", "version": 1, "title": "Pick a Card", "subtitle": "Face down. Every card counts.", "body": "Write four bold ideas on four scraps of paper and lay them face down. They pick one. Nobody sees the other three, ever.", "pack": "TEASE", "category": "teasing", "tags": ["choice", "surprise", "game"], "intensity": 4, "modes": ["TOGETHER"], "interactionType": "CHOICE", "durationMin": 10, "moods": ["bold", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_surprise_choices", "mood_intense"], "excludedByBoundaries": ["teasing_games", "mood_charged"], "chapterKinds": ["YOUR_CHOICE", "WILDCARD"], "noveltyWeight": 0.7, "repeatCooldownDays": 14, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_whisper_list", "version": 1, "title": "Three Things", "subtitle": "Whispered. Then nothing.", "body": "Whisper three things you want to do to them tonight. Then refuse to do any of them for ten minutes.", "pack": "TEASE", "category": "teasing", "tags": ["whisper", "desire", "anticipation"], "intensity": 4, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 10, "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_verbal", "teasing_anticipation"], "excludedByBoundaries": ["teasing_words", "teasing_anticipation"], "chapterKinds": ["TEASE"], "noveltyWeight": 0.7, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_not_until", "version": 1, "title": "Not Until", "subtitle": "The condition is theirs to meet.", "body": "Tell them what they get tonight, and one small condition they must meet first. Make the condition charming and slightly difficult.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "power", "game"], "intensity": 4, "modes": ["TOGETHER", "APART"], "interactionType": "CONTROL", "durationMin": 5, "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_playful_challenges", "power_take_the_lead"], "excludedByBoundaries": ["teasing_games", "power_leading"], "chapterKinds": ["CONTROL", "TEASE"], "noveltyWeight": 0.7, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_the_whole_evening", "version": 1, "title": "The Whole Evening", "subtitle": "Tease from the first minute.", "body": "Tease them from the first minute of the evening to the last: a look, a touch, a word, never more. Make the ending worth every minute.", "pack": "TEASE", "category": "teasing", "tags": ["slowBurn", "anticipation", "desire"], "intensity": 5, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 30, "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation", "mood_intense"], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "chapterKinds": ["TEASE", "FINALE"], "noveltyWeight": 0.8, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_edge_of_the_bed", "version": 1, "title": "Edge of the Bed", "subtitle": "Stay there.", "body": "They sit on the edge of the bed and stay there while you take your time deciding how close to come. They may ask. You may refuse.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "power", "slowBurn"], "intensity": 5, "modes": ["TOGETHER"], "interactionType": "CONTROL", "durationMin": 10, "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation", "power_take_the_lead"], "excludedByBoundaries": ["teasing_anticipation", "power_leading"], "chapterKinds": ["CONTROL", "FINALE"], "noveltyWeight": 0.8, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_one_word_orders", "version": 1, "title": "One-Word Requests", "subtitle": "Whispered. Obeyed.", "body": "For five minutes, you may only speak to them in single whispered words: slower, closer, stay, now. They do as you ask, within your limits.", "pack": "TEASE", "category": "teasing", "tags": ["whisper", "power", "instructions"], "intensity": 5, "modes": ["TOGETHER"], "interactionType": "CONTROL", "durationMin": 5, "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["power_follow_instructions", "teasing_verbal"], "excludedByBoundaries": ["power_yielding", "teasing_words", "power_negotiated"], "chapterKinds": ["CONTROL", "FINALE"], "noveltyWeight": 0.8, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_text_them_your_hands", "version": 1, "title": "Where Your Hands Would Be", "subtitle": "Tell them, slowly.", "body": "Message them where your hands would be if you were next to them right now, one message at a time, a minute apart.", "pack": "TEASE", "category": "teasing", "tags": ["message", "desire", "slowBurn"], "intensity": 5, "modes": ["APART"], "interactionType": "MESSAGE", "durationMin": 10, "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_verbal", "mood_intense"], "excludedByBoundaries": ["teasing_words", "mood_charged"], "chapterKinds": ["TEASE", "FINALE"], "noveltyWeight": 0.8, "repeatCooldownDays": 14, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_all_day", "version": 1, "title": "All Day Long", "subtitle": "Starts at breakfast.", "body": "From breakfast until you are alone tonight, drop one bold hint every few hours about how tonight will go. Deliver on every one.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "desire", "planning"], "intensity": 5, "modes": ["TOGETHER", "APART"], "interactionType": "CHALLENGE", "durationMin": 20, "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation", "teasing_delayed_reveal"], "excludedByBoundaries": ["teasing_anticipation"], "chapterKinds": ["TEASE", "FINALE"], "noveltyWeight": 0.8, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_the_longest_minute", "version": 1, "title": "The Longest Minute", "subtitle": "Nothing happens. Everything does.", "body": "Hold them, completely still, for one full minute without kissing. Breathe together. Then let the minute end however you both want it to.", "pack": "TEASE", "category": "teasing", "tags": ["slowBurn", "touch", "anticipation"], "intensity": 5, "modes": ["TOGETHER"], "interactionType": "SENSORY", "durationMin": 3, "moods": ["bold", "romantic"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation", "mood_intense"], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "chapterKinds": ["FINALE", "TEASE"], "noveltyWeight": 0.8, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_forbidden_word", "version": 1, "title": "The Forbidden Word", "subtitle": "Say it and lose.", "body": "Pick a word neither of you may say for the rest of the night. Whoever slips up hands the other one bold request, within your limits.", "pack": "TEASE", "category": "teasing", "tags": ["game", "dare", "verbal"], "intensity": 5, "modes": ["TOGETHER", "APART"], "interactionType": "CHALLENGE", "durationMin": 5, "moods": ["bold", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_playful_challenges", "mood_intense"], "excludedByBoundaries": ["teasing_games", "mood_charged"], "chapterKinds": ["WILDCARD", "CHALLENGE"], "noveltyWeight": 0.8, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_voice_night", "version": 1, "title": "Before You Sleep", "subtitle": "Their ears only.", "body": "Leave them a voice message to play when they are alone tonight: what you are thinking about, as honestly and as slowly as you dare.", "pack": "TEASE", "category": "teasing", "tags": ["voice", "bedtime", "desire"], "intensity": 5, "modes": ["APART"], "interactionType": "MESSAGE", "durationMin": 5, "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["comm_voice", "teasing_verbal"], "excludedByBoundaries": ["comm_voice", "teasing_words"], "chapterKinds": ["FINALE", "TEASE"], "noveltyWeight": 0.8, "repeatCooldownDays": 14, "requiresMedia": "VOICE", "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_make_them_ask", "version": 1, "title": "Make Them Ask", "subtitle": "Nicely.", "body": "Do not do the thing they want until they ask for it out loud, in a full sentence, nicely. Then make them ask once more.", "pack": "TEASE", "category": "teasing", "tags": ["verbal", "power", "anticipation"], "intensity": 5, "modes": ["TOGETHER"], "interactionType": "CONTROL", "durationMin": 5, "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["power_take_the_lead", "teasing_verbal"], "excludedByBoundaries": ["power_leading", "teasing_words"], "chapterKinds": ["CONTROL", "FINALE"], "noveltyWeight": 0.8, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_almost_everything", "version": 1, "title": "Almost Everything", "subtitle": "Leave one thing out.", "body": "Give them almost everything they ask for tonight. Keep one thing back, and tell them it is saved for next time.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "desire", "slowBurn"], "intensity": 5, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 10, "moods": ["bold", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_delayed_reveal", "mood_intense"], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "chapterKinds": ["TEASE", "WILDCARD"], "noveltyWeight": 0.8, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_by_distance", "version": 1, "title": "Closer by the Hour", "subtitle": "One message each hour.", "body": "Describe your evening together hour by hour in messages, from the moment you meet to the moment you both stop talking. Send one each hour.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "message", "countdown"], "intensity": 5, "modes": ["APART"], "interactionType": "MESSAGE", "durationMin": 10, "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_countdown", "mood_intense"], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "chapterKinds": ["TEASE", "YOUR_CHOICE"], "noveltyWeight": 0.8, "repeatCooldownDays": 14, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_you_first", "version": 1, "title": "You First", "subtitle": "They show you how.", "body": "Ask them to show you, slowly, exactly how they would tease you if they were in charge tonight. Then turn it back on them.", "pack": "TEASE", "category": "teasing", "tags": ["switch", "anticipation", "power"], "intensity": 5, "modes": ["TOGETHER"], "interactionType": "CONTROL", "durationMin": 10, "moods": ["bold", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": ["power_switch_roles", "teasing_anticipation"], "excludedByBoundaries": ["power_switching", "teasing_anticipation"], "chapterKinds": ["CONTROL", "FINALE"], "noveltyWeight": 0.8, "repeatCooldownDays": 21, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-18T00:00:00.000Z", "updatedAt": "2026-09-18T00:00:00.000Z"},
-    {"id": "tease_one_a_minute", "version": 1, "title": "One a Minute", "subtitle": "And not a second early.", "body": "Set a timer for ten minutes. On each minute, one small thing happens — a touch, a word, a look — and absolutely nothing happens in between. Neither of you may speak except on the minute. At ten, whoever has been waiting worst says so out loud.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "countdown", "slowBurn"], "intensity": 1, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 10, "moods": ["naughty", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_countdown"], "excludedByBoundaries": ["teasing_anticipation"], "chapterKinds": ["WARM_UP", "TEASE"], "noveltyWeight": 0.6, "repeatCooldownDays": 20, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tease_the_price_list", "version": 1, "title": "The Price List", "subtitle": "Everything costs a wait.", "body": "Write a short list of four things they might want tonight, each with a price in minutes of waiting. They may call for anything on it, any number of times, but the wait is paid first and the clock is visible. Anything they never call for is free tomorrow.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "choice", "planning"], "intensity": 2, "modes": ["TOGETHER", "APART"], "interactionType": "CHOICE", "durationMin": 20, "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_delayed_reveal"], "excludedByBoundaries": ["teasing_anticipation", "power_leading"], "chapterKinds": ["TEASE", "YOUR_CHOICE"], "noveltyWeight": 0.7, "repeatCooldownDays": 25, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tease_guess_what_i_will_do", "version": 1, "title": "Call It", "subtitle": "Right means it stops.", "body": "Before each thing you do, they get one guess at what it is going to be. Guess right and you have to do something else instead. Guess wrong and you do exactly what you had planned, and take twice as long over it. Six rounds.", "pack": "TEASE", "category": "teasing", "tags": ["prediction", "teasing", "anticipation"], "intensity": 2, "modes": ["TOGETHER"], "interactionType": "PREDICTION", "durationMin": 15, "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_surprise_choices"], "excludedByBoundaries": ["teasing_games", "teasing_anticipation"], "chapterKinds": ["TEASE", "CURIOSITY"], "noveltyWeight": 0.7, "repeatCooldownDays": 25, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tease_half_now_half_later", "version": 1, "title": "Half Now, Half Later", "subtitle": "They pick which half.", "body": "Describe something you intend to do tonight in two halves, and let them choose which half happens now. The other half does not happen for at least an hour, and neither of you may mention it in between. Whoever brings it up first loses their say in how it goes.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "choice", "slowBurn"], "intensity": 3, "modes": ["TOGETHER"], "interactionType": "CHOICE", "durationMin": 20, "moods": ["naughty", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_delayed_reveal"], "excludedByBoundaries": ["teasing_anticipation"], "chapterKinds": ["TEASE", "YOUR_CHOICE"], "noveltyWeight": 0.7, "repeatCooldownDays": 25, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tease_the_three_stops", "version": 1, "title": "Three Stops", "subtitle": "Each one longer than the last.", "body": "Whatever you start, stop it three times before it finishes: ten seconds the first time, thirty the second, a full minute the last. During each stop, neither of you moves or says anything. After the last one, they decide whether there is one more.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "slowBurn", "teasing"], "intensity": 3, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 20, "moods": ["naughty", "bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation"], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "chapterKinds": ["TEASE", "CHALLENGE"], "noveltyWeight": 0.7, "repeatCooldownDays": 25, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tease_ask_me_twice", "version": 1, "title": "Ask Me Twice", "subtitle": "The first time never counts.", "body": "For the next half hour, nothing they ask for happens the first time they ask. It happens the second time, and only if the second asking is better than the first. Anything asked for three times happens immediately, and you both know what that costs them.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "verbal", "teasing"], "intensity": 3, "modes": ["TOGETHER", "APART"], "interactionType": "CONTROL", "durationMin": 20, "moods": ["naughty", "bold"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_verbal"], "excludedByBoundaries": ["teasing_anticipation", "teasing_words"], "chapterKinds": ["TEASE", "CONTROL"], "noveltyWeight": 0.7, "repeatCooldownDays": 25, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tease_the_sealed_next_thing", "version": 1, "title": "Sealed Next Thing", "subtitle": "Written down before it starts.", "body": "Write down the next three things you are going to do, fold the paper, and put it where they can see it but not read it. Do them in the written sequence, with a wait between each. They may read the paper at any point, and reading it ends the evening's teasing.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "surprise", "slowBurn"], "intensity": 3, "modes": ["TOGETHER"], "interactionType": "SURPRISE", "durationMin": 20, "moods": ["mysterious", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_delayed_reveal"], "excludedByBoundaries": ["teasing_anticipation", "explore_surprise"], "chapterKinds": ["TEASE", "CURIOSITY"], "noveltyWeight": 0.8, "repeatCooldownDays": 30, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tease_their_own_pace", "version": 1, "title": "Their Own Pace", "subtitle": "They set it, then have to live with it.", "body": "Before you start, they choose the pace for the next twenty minutes: half speed, a quarter, or stopping every thirty seconds. Whatever they choose, you keep to it exactly, and they are not allowed to change their mind once the clock has started.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "choice", "slowBurn"], "intensity": 4, "modes": ["TOGETHER"], "interactionType": "CONTROL", "durationMin": 20, "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_anticipation"], "excludedByBoundaries": ["teasing_anticipation", "power_negotiated"], "chapterKinds": ["TEASE", "CONTROL"], "noveltyWeight": 0.7, "repeatCooldownDays": 25, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tease_not_until_they_say_it", "version": 1, "title": "Not Until They Say It", "subtitle": "The exact sentence, out loud.", "body": "Agree one sentence now that they have to say before anything else happens — something they would not normally say out loud. Then start, and stop short of it, repeatedly. Nothing goes further until the sentence is said, in full, without being prompted.", "pack": "TEASE", "category": "teasing", "tags": ["verbal", "anticipation", "desire"], "intensity": 4, "modes": ["TOGETHER"], "interactionType": "CONTROL", "durationMin": 20, "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_verbal"], "excludedByBoundaries": ["teasing_words", "teasing_anticipation"], "chapterKinds": ["TEASE", "CONTROL"], "noveltyWeight": 0.8, "repeatCooldownDays": 30, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tease_the_gap_in_the_middle", "version": 1, "title": "The Gap", "subtitle": "Twenty minutes of nothing, on purpose.", "body": "Get as far as you both want to, then stop completely and do something ordinary for twenty minutes: make a drink, put something on, talk about your day. Neither of you may refer to it. When the twenty minutes are up, carry on from exactly where you stopped.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "slowBurn", "teasing"], "intensity": 4, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 30, "moods": ["bold", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_delayed_reveal"], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "chapterKinds": ["TEASE", "CHALLENGE"], "noveltyWeight": 0.8, "repeatCooldownDays": 30, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tease_bid_for_it", "version": 1, "title": "Bid For It", "subtitle": "In minutes, and the bidding is binding.", "body": "Name three things you would do tonight. They bid for each one in minutes of waiting, and cannot bid more than they are willing to sit through. Highest bid on each is honoured in the sequence they were won, and the waits run back to back, not at the same time.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "choice", "game"], "intensity": 4, "modes": ["TOGETHER", "APART"], "interactionType": "CHOICE", "durationMin": 30, "moods": ["bold", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_delayed_reveal"], "excludedByBoundaries": ["teasing_anticipation", "teasing_games"], "chapterKinds": ["TEASE", "YOUR_CHOICE"], "noveltyWeight": 0.8, "repeatCooldownDays": 30, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tease_all_of_it_and_then_nothing", "version": 1, "title": "Then Nothing", "subtitle": "Stop at the best possible moment.", "body": "Take them as close as you both agreed to go, and then stop. Not slow down: stop, get up and leave it there for the rest of the evening. Tomorrow, one of you gets to decide when it picks back up, and the other one does not get asked.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "slowBurn", "desire"], "intensity": 5, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 30, "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_delayed_reveal", "mood_intense"], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "chapterKinds": ["TEASE", "FINALE"], "noveltyWeight": 0.9, "repeatCooldownDays": 35, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tease_an_hour_of_almost", "version": 1, "title": "An Hour of Almost", "subtitle": "Nothing finished, nothing stopped.", "body": "One hour, and nothing in it is allowed to finish. Every time either of you gets close, whoever is closer says so out loud and you both change what you are doing. Keep a count of how many times that happens. Whoever said it more decides how the hour ends.", "pack": "TEASE", "category": "teasing", "tags": ["anticipation", "slowBurn", "desire"], "intensity": 5, "modes": ["TOGETHER"], "interactionType": "CHALLENGE", "durationMin": 30, "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": ["mood_intense"], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "chapterKinds": ["TEASE", "FINALE"], "noveltyWeight": 0.8, "repeatCooldownDays": 35, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "tease_they_wait_where_told", "version": 1, "title": "Wait There", "subtitle": "Not told how long.", "body": "Send them to wait somewhere specific, exactly as you leave them, with no idea how long it will be. Take longer than they expect. Come back once, change one thing, and leave again. Neither of you says a word until you come back for the second time.", "pack": "TEASE", "category": "power", "tags": ["anticipation", "instructions", "follow"], "intensity": 5, "modes": ["TOGETHER"], "interactionType": "CONTROL", "durationMin": 25, "moods": ["bold", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": ["teasing_secret_instructions"], "excludedByBoundaries": ["teasing_instructions", "teasing_anticipation", "power_yielding"], "chapterKinds": ["CONTROL", "TEASE"], "noveltyWeight": 0.8, "repeatCooldownDays": 30, "requiresMedia": null, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"}
+    {
+      "id": "flirty_001",
+      "version": 1,
+      "title": "Stop Short",
+      "subtitle": "Make them lean in.",
+      "body": "Lean in as if to kiss them and stop a breath away. Hold the distance for ten full seconds while looking into their eyes. Smile, pull back, and walk away to pour a drink. Come back only when they ask.",
+      "pack": "TEASE",
+      "category": "teasing",
+      "tags": [
+        "teasing",
+        "anticipation",
+        "kissing"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "interactionType": "CHALLENGE",
+      "durationMin": 2,
+      "moods": [
+        "naughty",
+        "mysterious"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "teasing_anticipation",
+        "teasing_games"
+      ],
+      "chapterKinds": [
+        "TEASE"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 14,
+      "requiresMedia": null,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "flirty_002",
+      "version": 1,
+      "title": "Steal The Line",
+      "subtitle": "Only songs and films allowed.",
+      "body": "Flirt using only lines from songs or films. Deliver each one with full intent. They have to guess the source. After three correct guesses they get to choose where you kiss them next.",
+      "pack": "TEASE",
+      "category": "communication",
+      "tags": [
+        "flirting",
+        "game",
+        "laughter"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER",
+        "APART"
+      ],
+      "interactionType": "CHALLENGE",
+      "durationMin": 5,
+      "moods": [
+        "unpredictable",
+        "talk"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting"
+      ],
+      "chapterKinds": [
+        "WILDCARD",
+        "CHALLENGE"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 14,
+      "requiresMedia": null,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "flirty_003",
+      "version": 1,
+      "title": "Only A Lover Knows",
+      "subtitle": "Right answer gets a kiss.",
+      "body": "Ask each other three questions only a lover would know the answer to. Every correct answer earns a deep kiss wherever the winner chooses. Every wrong answer earns a dare of the winner's choosing, still within clothes.",
+      "pack": "TEASE",
+      "category": "communication",
+      "tags": [
+        "game",
+        "kissing",
+        "prediction"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "interactionType": "CHALLENGE",
+      "durationMin": 8,
+      "moods": [
+        "unpredictable",
+        "romantic"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting"
+      ],
+      "chapterKinds": [
+        "CHALLENGE",
+        "WILDCARD"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 14,
+      "requiresMedia": null,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "flirty_004",
+      "version": 1,
+      "title": "Hands Only",
+      "subtitle": "No words for sixty seconds.",
+      "body": "For one full minute communicate only through your hands on their body. Afterwards each of you says what you think the other was trying to tell you. Then do it again with the feedback.",
+      "pack": "TEASE",
+      "category": "sensory",
+      "tags": [
+        "touch",
+        "silent",
+        "anticipation"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "interactionType": "SENSORY",
+      "durationMin": 3,
+      "moods": [
+        "romantic",
+        "mysterious"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "sensory_touch"
+      ],
+      "chapterKinds": [
+        "WARM_UP",
+        "TEASE"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 14,
+      "requiresMedia": null,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "flirty_005",
+      "version": 1,
+      "title": "Innocent Word",
+      "subtitle": "Means the opposite.",
+      "body": "Agree on an ordinary word that secretly means 'I want your cock or pussy right now'. Use it at least three times in normal conversation tonight. Every time it is said, the other person has to touch the speaker somewhere private within the next minute.",
+      "pack": "TEASE",
+      "category": "teasing",
+      "tags": [
+        "secrets",
+        "game",
+        "teasing"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER",
+        "APART"
+      ],
+      "interactionType": "CHALLENGE",
+      "durationMin": 5,
+      "moods": [
+        "naughty",
+        "mysterious"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "teasing_anticipation",
+        "teasing_games"
+      ],
+      "chapterKinds": [
+        "TEASE",
+        "WILDCARD"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 21,
+      "requiresMedia": null,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "flirty_006",
+      "version": 1,
+      "title": "Down The Line",
+      "subtitle": "Stop at the edge of their shirt.",
+      "body": "Start kissing at their neck and work slowly down to their collarbone. Linger there. Open the top buttons or pull the neckline lower if you can. Tell them out loud what you want to do once the fabric is gone.",
+      "pack": "TEASE",
+      "category": "sensory",
+      "tags": [
+        "kissing",
+        "neck",
+        "anticipation"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "interactionType": "CHALLENGE",
+      "durationMin": 5,
+      "moods": [
+        "naughty",
+        "romantic"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "sensory_touch"
+      ],
+      "chapterKinds": [
+        "TEASE",
+        "WARM_UP"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 14,
+      "requiresMedia": null,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "flirty_007",
+      "version": 1,
+      "title": "I Like It When",
+      "subtitle": "Five times, no stopping.",
+      "body": "Finish the sentence 'I like it when you...' five times in a row without pausing longer than two seconds. Make each one more specific and physical than the last. They pick their favourite and you explain why you said it.",
+      "pack": "TEASE",
+      "category": "communication",
+      "tags": [
+        "verbal",
+        "desire",
+        "compliments"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER",
+        "APART"
+      ],
+      "interactionType": "CONVERSATION",
+      "durationMin": 5,
+      "moods": [
+        "naughty",
+        "talk"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting"
+      ],
+      "chapterKinds": [
+        "CURIOSITY",
+        "WARM_UP"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 14,
+      "requiresMedia": null,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "flirty_008",
+      "version": 1,
+      "title": "Ear Only",
+      "subtitle": "Describe it while they cannot see your face.",
+      "body": "Lean in so your lips almost touch their ear. Whisper a detailed sexual fantasy about the two of you for a full minute. Describe positions, sounds, and what you want them to do. Do not let them interrupt until you finish.",
+      "pack": "TEASE",
+      "category": "communication",
+      "tags": [
+        "whisper",
+        "fantasy",
+        "verbal",
+        "desire"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "interactionType": "CHALLENGE",
+      "durationMin": 3,
+      "moods": [
+        "naughty",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting"
+      ],
+      "chapterKinds": [
+        "TEASE",
+        "CURIOSITY"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 14,
+      "requiresMedia": null,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "flirty_009",
+      "version": 1,
+      "title": "Bolder Each Line",
+      "subtitle": "First to laugh goes again.",
+      "body": "Take turns saying one flirty or sexual line to each other. Each line must be bolder than the last. The first person to laugh, look away, or break has to deliver their next line on their knees.",
+      "pack": "TEASE",
+      "category": "communication",
+      "tags": [
+        "flirting",
+        "dare",
+        "game"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER",
+        "APART"
+      ],
+      "interactionType": "CHALLENGE",
+      "durationMin": 5,
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting"
+      ],
+      "chapterKinds": [
+        "TEASE",
+        "CHALLENGE"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 14,
+      "requiresMedia": null,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "flirty_010",
+      "version": 1,
+      "title": "Send The Face",
+      "subtitle": "No caption needed.",
+      "body": "Send them a photo of the exact expression you would make if they walked through the door right now ready to fuck. No text. Let the face do the work. They reply with theirs.",
+      "pack": "TEASE",
+      "category": "communication",
+      "tags": [
+        "photo",
+        "flirting",
+        "desire"
+      ],
+      "intensity": 2,
+      "modes": [
+        "APART"
+      ],
+      "interactionType": "MESSAGE",
+      "durationMin": 2,
+      "moods": [
+        "naughty",
+        "mysterious"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting"
+      ],
+      "chapterKinds": [
+        "TEASE",
+        "WILDCARD"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 14,
+      "requiresMedia": "PHOTO",
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "flirty_011",
+      "version": 1,
+      "title": "What I Am Wearing",
+      "subtitle": "Describe it like a tease.",
+      "body": "Describe what you are wearing right now in the most explicit, cinematic detail you can. Tell them which pieces you want them to remove first and how. They reply with the same level of detail about theirs.",
+      "pack": "TEASE",
+      "category": "communication",
+      "tags": [
+        "message",
+        "desire",
+        "verbal"
+      ],
+      "intensity": 2,
+      "modes": [
+        "APART"
+      ],
+      "interactionType": "MESSAGE",
+      "durationMin": 5,
+      "moods": [
+        "naughty",
+        "talk"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting"
+      ],
+      "chapterKinds": [
+        "TEASE",
+        "WARM_UP"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 14,
+      "requiresMedia": null,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "flirty_012",
+      "version": 1,
+      "title": "Kiss And Narrate",
+      "subtitle": "Tell them while your mouth is on them.",
+      "body": "Kiss them deeply while describing, between kisses, exactly what you are going to do to their cock or pussy later. Keep the description graphic and specific. Do not stop kissing for more than three seconds at a time.",
+      "pack": "TEASE",
+      "category": "communication",
+      "tags": [
+        "kissing",
+        "verbal",
+        "desire"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "interactionType": "CHALLENGE",
+      "durationMin": 5,
+      "moods": [
+        "naughty",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting"
+      ],
+      "chapterKinds": [
+        "TEASE"
+      ],
+      "noveltyWeight": 0.55,
+      "repeatCooldownDays": 14,
+      "requiresMedia": null,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "flirty_013",
+      "version": 1,
+      "title": "Across The Room",
+      "subtitle": "Messages only, no talking.",
+      "body": "Sit on opposite sides of the room. Text each other increasingly explicit messages about what you want to do when you finally cross the space. The first one to stand up and walk over loses and has to do whatever the other just described.",
+      "pack": "TEASE",
+      "category": "communication",
+      "tags": [
+        "message",
+        "teasing",
+        "anticipation"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "interactionType": "MESSAGE",
+      "durationMin": 10,
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting"
+      ],
+      "chapterKinds": [
+        "TEASE",
+        "CHALLENGE"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 14,
+      "requiresMedia": null,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "flirty_014",
+      "version": 1,
+      "title": "Under The Shirt",
+      "subtitle": "Dance with skin contact.",
+      "body": "Put on a slow song. Dance close with both of your hands inside each other's shirts. Explore freely over skin and under fabric. When the song ends, leave your hands there for another thirty seconds of silence.",
+      "pack": "TEASE",
+      "category": "sensory",
+      "tags": [
+        "touch",
+        "dancing",
+        "music"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "interactionType": "SENSORY",
+      "durationMin": 5,
+      "moods": [
+        "naughty",
+        "romantic"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "sensory_touch"
+      ],
+      "chapterKinds": [
+        "TEASE",
+        "WARM_UP"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 14,
+      "requiresMedia": null,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "flirty_015",
+      "version": 1,
+      "title": "Just Met",
+      "subtitle": "Play strangers who want to leave together.",
+      "body": "Pretend you have never met. One of you approaches the other as if at a bar. Build the conversation toward leaving together. Keep it charged. When you both agree to 'leave', kiss like you have been waiting all night.",
+      "pack": "TEASE",
+      "category": "roleplay",
+      "tags": [
+        "roleplay",
+        "strangers",
+        "flirting"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "interactionType": "ROLEPLAY",
+      "durationMin": 10,
+      "moods": [
+        "naughty",
+        "mysterious"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "roleplay_characters"
+      ],
+      "chapterKinds": [
+        "ROLEPLAY",
+        "TEASE"
+      ],
+      "noveltyWeight": 0.55,
+      "repeatCooldownDays": 21,
+      "requiresMedia": null,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "flirty_016",
+      "version": 1,
+      "title": "One Piece At A Time",
+      "subtitle": "Comment on every layer.",
+      "body": "Take turns removing one piece of clothing from each other. After each piece, the person who removed it describes what they just uncovered and what they plan to do with it later. Keep going until you are both down to underwear.",
+      "pack": "TEASE",
+      "category": "mood",
+      "tags": [
+        "undressing",
+        "verbal",
+        "anticipation"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "interactionType": "CHALLENGE",
+      "durationMin": 10,
+      "moods": [
+        "naughty",
+        "bold"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_gentle"
+      ],
+      "chapterKinds": [
+        "TEASE",
+        "CHALLENGE"
+      ],
+      "noveltyWeight": 0.55,
+      "repeatCooldownDays": 14,
+      "requiresMedia": null,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "flirty_017",
+      "version": 1,
+      "title": "Against The Wall",
+      "subtitle": "Kiss like you cannot wait.",
+      "body": "Pin them against a wall with your body. Kiss them hard and deep while grinding against them. Keep both of their hands above their head or against the wall. Do not let them move for a full minute.",
+      "pack": "TEASE",
+      "category": "mood",
+      "tags": [
+        "kissing",
+        "power",
+        "anticipation"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "interactionType": "CHALLENGE",
+      "durationMin": 3,
+      "moods": [
+        "bold",
+        "naughty"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_gentle"
+      ],
+      "chapterKinds": [
+        "TEASE",
+        "CONTROL"
+      ],
+      "noveltyWeight": 0.55,
+      "repeatCooldownDays": 14,
+      "requiresMedia": null,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "flirty_018",
+      "version": 1,
+      "title": "Voice Before Sleep",
+      "subtitle": "Thirty seconds of what you would do.",
+      "body": "Record a thirty-second voice note describing what you would do if you were there to put them to bed. Keep it explicit enough that they will replay it. Send it and do not answer until morning.",
+      "pack": "TEASE",
+      "category": "communication",
+      "tags": [
+        "voice",
+        "bedtime",
+        "desire"
+      ],
+      "intensity": 2,
+      "modes": [
+        "APART"
+      ],
+      "interactionType": "MESSAGE",
+      "durationMin": 3,
+      "moods": [
+        "naughty",
+        "romantic"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting"
+      ],
+      "chapterKinds": [
+        "FINALE",
+        "TEASE"
+      ],
+      "noveltyWeight": 0.55,
+      "repeatCooldownDays": 14,
+      "requiresMedia": "VOICE",
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    }
   ]
 }

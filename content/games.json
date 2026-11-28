@@ -6,8 +6,8 @@
       "prefix": "dice",
       "file": "heat-dice.json",
       "title": "Heat Dice",
-      "tagline": "Three dice. Do what they say.",
-      "description": "The card sets the rule. The dice say how, which, and how long.",
+      "tagline": "What. Where. How long.",
+      "description": "Roll what you do, where you do it, and how long or how hard.",
       "modes": [
         "TOGETHER"
       ],
@@ -27,36 +27,42 @@
           "text": "PROMPT",
           "dice": [
             {
-              "label": "How",
-              "faces": [
-                "Slowly",
-                "Slower than that",
-                "Eyes shut",
-                "Standing up",
-                "Your way",
-                "Their way"
-              ]
-            },
-            {
-              "label": "Which",
+              "label": "What",
               "faces": "PROMPT"
             },
             {
-              "label": "How long",
+              "label": "Where",
               "faces": [
-                "30 seconds",
-                "1 minute",
-                "2 minutes",
-                "3 minutes",
-                "5 minutes",
-                "Until they say stop"
+                "Lips / mouth",
+                "Neck / ear",
+                "Chest / nipples",
+                "Inner thighs",
+                "Ass",
+                "Cock or pussy",
+                "Face",
+                "Wherever they want"
+              ]
+            },
+            {
+              "label": "How / how long",
+              "faces": [
+                "Slowly — 30 seconds",
+                "Slowly — 1 minute",
+                "Firmly — 1 minute",
+                "Hard — 2 minutes",
+                "3 times",
+                "5 times",
+                "Until they say stop",
+                "Until you decide to stop"
               ],
               "seconds": [
                 30,
                 60,
+                60,
                 120,
-                180,
-                300,
+                0,
+                0,
+                0,
                 0
               ]
             }

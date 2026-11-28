@@ -1,56 +1,398 @@
 {
   "description": "The closed vocabulary content may use (BUILD_PROMPT.md section 9.4: unknown tags, moods and packs fail the build). moods, interactionTypes and chapterKinds are mirrored by enums in :core:model, and a test keeps them in lockstep.",
-  "moods": ["romantic", "naughty", "bold", "unpredictable", "mysterious", "roleplay", "talk", "experimental"],
+  "moods": [
+    "romantic",
+    "naughty",
+    "bold",
+    "unpredictable",
+    "mysterious",
+    "roleplay",
+    "talk",
+    "experimental",
+    "intense"
+  ],
   "interactionTypes": [
-    "CONVERSATION", "CONFESSION", "CHALLENGE", "CHOICE", "PREDICTION", "REVEAL",
-    "SURPRISE", "CONTROL", "MEMORY", "ROLEPLAY", "SENSORY", "MESSAGE"
+    "CONVERSATION",
+    "CONFESSION",
+    "CHALLENGE",
+    "CHOICE",
+    "PREDICTION",
+    "REVEAL",
+    "SURPRISE",
+    "CONTROL",
+    "MEMORY",
+    "ROLEPLAY",
+    "SENSORY",
+    "MESSAGE"
   ],
   "chapterKinds": [
-    "WARM_UP", "CURIOSITY", "TEASE", "CHALLENGE", "CONTROL", "CONFESSION",
-    "ROLEPLAY", "WILDCARD", "YOUR_CHOICE", "FINALE"
+    "WARM_UP",
+    "CURIOSITY",
+    "TEASE",
+    "CHALLENGE",
+    "CONTROL",
+    "CONFESSION",
+    "ROLEPLAY",
+    "WILDCARD",
+    "YOUR_CHOICE",
+    "FINALE"
   ],
-  "media": ["VOICE", "PHOTO"],
-  "statuses": ["draft", "published", "disabled", "archived"],
+  "media": [
+    "VOICE",
+    "PHOTO"
+  ],
+  "statuses": [
+    "draft",
+    "published",
+    "disabled",
+    "archived"
+  ],
   "tags": [
-    "flirting", "compliments", "eyeContact", "kissing", "touch", "massage", "whisper",
-    "teasing", "anticipation", "slowBurn", "verbal", "dare", "game", "choice", "prediction",
-    "laughter", "dancing", "music", "lighting", "scent", "taste", "texture", "blindfold",
-    "temperature", "roleplay", "strangers", "characters", "costume", "fantasy", "adventure",
-    "mysteryDate", "power", "lead", "follow", "instructions", "switch", "confession", "secrets",
-    "memories", "future", "gratitude", "vulnerability", "trust", "novelty", "surprise", "gift",
-    "date", "planning", "countdown", "ritual", "bedtime", "morning", "distance", "voice",
-    "photo", "letter", "message", "storytelling", "desire", "checkIn", "aftercare"
+    "adventure",
+    "aftercare",
+    "almost caught",
+    "anal",
+    "anticipation",
+    "bedtime",
+    "begging",
+    "blindfold",
+    "blowjob",
+    "bondage",
+    "breath",
+    "breath play",
+    "car",
+    "characters",
+    "checkIn",
+    "choice",
+    "choking",
+    "collar",
+    "compliments",
+    "confession",
+    "control",
+    "costume",
+    "countdown",
+    "creampie",
+    "cum play",
+    "cunnilingus",
+    "dancing",
+    "dare",
+    "date",
+    "deep",
+    "desire",
+    "dirty talk",
+    "distance",
+    "domination",
+    "double penetration",
+    "edging",
+    "endurance",
+    "explicit",
+    "eyeContact",
+    "facesitting",
+    "facial",
+    "fantasy",
+    "finger",
+    "fisting",
+    "flash",
+    "flirting",
+    "fluid",
+    "fluid exchange",
+    "follow",
+    "forced orgasm",
+    "future",
+    "game",
+    "gift",
+    "gratitude",
+    "hair pulling",
+    "handjob",
+    "humiliation",
+    "impact",
+    "instructions",
+    "intensity",
+    "intimacy",
+    "kissing",
+    "laughter",
+    "lead",
+    "letter",
+    "lighting",
+    "lube",
+    "marking",
+    "marks",
+    "massage",
+    "masturbation",
+    "memories",
+    "message",
+    "mirror",
+    "morning",
+    "music",
+    "mysteryDate",
+    "neck",
+    "nipple clamps",
+    "no underwear",
+    "novelty",
+    "nudity",
+    "oral",
+    "orgasm",
+    "orgasm control",
+    "orgasm denial",
+    "overstimulation",
+    "ownership",
+    "pain",
+    "pegging",
+    "penetration",
+    "photo",
+    "piss",
+    "planning",
+    "position",
+    "power",
+    "power exchange",
+    "prediction",
+    "protocol",
+    "public",
+    "restraint",
+    "riding",
+    "rimjob",
+    "risk",
+    "ritual",
+    "roleplay",
+    "rough",
+    "scent",
+    "secrets",
+    "sensory",
+    "silent",
+    "sixty-nine",
+    "slowBurn",
+    "spanking",
+    "storytelling",
+    "strangers",
+    "strap-on",
+    "strip",
+    "submission",
+    "surprise",
+    "swallow",
+    "switch",
+    "taboo",
+    "taste",
+    "tasting",
+    "tease",
+    "teasing",
+    "temperature",
+    "texture",
+    "throat",
+    "touch",
+    "toy",
+    "trust",
+    "undressing",
+    "verbal",
+    "vibrator",
+    "visual",
+    "voice",
+    "vulnerability",
+    "watersports",
+    "whipping",
+    "whisper"
   ],
   "games": {
-    "primitives": ["QUESTION", "CHOICE", "PREDICTION", "VOTE", "REVEAL", "TIMER", "CHALLENGE", "REACTION", "DRAW", "DICE", "DIAL", "MEDIA"],
-    "who": ["ACTIVE", "OTHER", "EACH", "TOGETHER"],
-    "answers": ["SPOKEN", "TEXT", "STATEMENTS"],
-    "outcomes": ["MATCH", "AGREEMENT", "PREDICTED", "JUDGED", "LIE_FOUND", "WINNER", "DISTANCE", "SHARED"],
-    "turns": ["SHARED", "ALTERNATE"],
-    "scoring": ["NONE", "MATCHES", "POINTS"],
-    "voteOptions": ["ME", "YOU", "TIE"],
-    "promptKinds": ["TRUTH", "DARE"]
+    "primitives": [
+      "QUESTION",
+      "CHOICE",
+      "PREDICTION",
+      "VOTE",
+      "REVEAL",
+      "TIMER",
+      "CHALLENGE",
+      "REACTION",
+      "DRAW",
+      "DICE",
+      "DIAL",
+      "MEDIA"
+    ],
+    "who": [
+      "ACTIVE",
+      "OTHER",
+      "EACH",
+      "TOGETHER"
+    ],
+    "answers": [
+      "SPOKEN",
+      "TEXT",
+      "STATEMENTS"
+    ],
+    "outcomes": [
+      "MATCH",
+      "AGREEMENT",
+      "PREDICTED",
+      "JUDGED",
+      "LIE_FOUND",
+      "WINNER",
+      "DISTANCE",
+      "SHARED"
+    ],
+    "turns": [
+      "SHARED",
+      "ALTERNATE"
+    ],
+    "scoring": [
+      "NONE",
+      "MATCHES",
+      "POINTS"
+    ],
+    "voteOptions": [
+      "ME",
+      "YOU",
+      "TIE"
+    ],
+    "promptKinds": [
+      "TRUTH",
+      "DARE"
+    ]
   },
   "boundaryKeywords": [
-    { "pattern": "blindfold\\w*", "themes": ["sensory_blindfold"] },
-    { "pattern": "ice(?: cubes?)?|temperature|warm and cool", "themes": ["sensory_temperature"] },
-    { "pattern": "massag\\w*", "themes": ["sensory_touch"] },
-    { "pattern": "strangers?", "themes": ["roleplay_strangers"] },
-    { "pattern": "costumes?|in character|play a character", "themes": ["roleplay_characters"] },
+    {
+      "pattern": "blindfold\\w*",
+      "themes": [
+        "sensory_blindfold"
+      ]
+    },
+    {
+      "pattern": "ice(?: cubes?)?|temperature|warm and cool",
+      "themes": [
+        "sensory_temperature"
+      ]
+    },
+    {
+      "pattern": "massag\\w*",
+      "themes": [
+        "sensory_touch"
+      ]
+    },
+    {
+      "pattern": "strangers?",
+      "themes": [
+        "roleplay_strangers"
+      ]
+    },
+    {
+      "pattern": "costumes?|in character|play a character",
+      "themes": [
+        "roleplay_characters"
+      ]
+    },
     {
       "pattern": "instructions?|orders?|obey\\w*|commands?",
-      "themes": ["power_yielding", "teasing_instructions", "power_negotiated", "roleplay_power"]
+      "themes": [
+        "power_yielding",
+        "teasing_instructions",
+        "power_negotiated",
+        "roleplay_power"
+      ]
     },
     {
       "pattern": "in charge|in control|control",
-      "themes": ["power_leading", "power_yielding", "power_negotiated", "power_switching", "roleplay_power"]
+      "themes": [
+        "power_leading",
+        "power_yielding",
+        "power_negotiated",
+        "power_switching",
+        "roleplay_power"
+      ]
     },
-    { "pattern": "safe ?word", "themes": ["power_negotiated", "roleplay_power"] },
-    { "pattern": "voice (?:notes?|memos?|messages?)", "themes": ["comm_voice"] },
+    {
+      "pattern": "safe ?word",
+      "themes": [
+        "power_negotiated",
+        "roleplay_power"
+      ]
+    },
+    {
+      "pattern": "voice (?:notes?|memos?|messages?)",
+      "themes": [
+        "comm_voice"
+      ]
+    },
     {
       "pattern": "fantas(?:y|ies|ise|ize)\\w*",
-      "themes": ["comm_fantasies", "roleplay_characters", "roleplay_strangers", "roleplay_power"]
+      "themes": [
+        "comm_fantasies",
+        "roleplay_characters",
+        "roleplay_strangers",
+        "roleplay_power"
+      ]
     },
-    { "pattern": "confess\\w*", "themes": ["comm_confessions"] }
+    {
+      "pattern": "confess\\w*",
+      "themes": [
+        "comm_confessions"
+      ]
+    },
+    {
+      "pattern": "anal|ass\\b|rimjob|pegging|fisting",
+      "themes": [
+        "explore_anal",
+        "explore_shared_curiosity"
+      ]
+    },
+    {
+      "pattern": "spank\\w*|whip\\w*|paddle|impact|marks?",
+      "themes": [
+        "power_impact",
+        "power_negotiated"
+      ]
+    },
+    {
+      "pattern": "bondage|tied|restraints?|collar",
+      "themes": [
+        "power_bondage",
+        "power_yielding"
+      ]
+    },
+    {
+      "pattern": "chok\\w*|breath play|throat",
+      "themes": [
+        "power_breath",
+        "power_negotiated"
+      ]
+    },
+    {
+      "pattern": "public|flash\\w*|pantyless|no underwear|parked car",
+      "themes": [
+        "explore_public",
+        "explore_novelty"
+      ]
+    },
+    {
+      "pattern": "piss|watersports|urine",
+      "themes": [
+        "explore_fluid",
+        "explore_shared_curiosity"
+      ]
+    },
+    {
+      "pattern": "cum play|creampie|facial|swallow|semen",
+      "themes": [
+        "explore_cum_play",
+        "mood_charged"
+      ]
+    },
+    {
+      "pattern": "humiliat\\w*|degrad\\w*",
+      "themes": [
+        "power_humiliation",
+        "power_negotiated"
+      ]
+    },
+    {
+      "pattern": "edge\\w*|orgasm denial|forced orgasm",
+      "themes": [
+        "teasing_edging",
+        "power_negotiated"
+      ]
+    },
+    {
+      "pattern": "nipple clamps?|clothespins?",
+      "themes": [
+        "power_impact",
+        "sensory_touch"
+      ]
+    }
   ]
 }

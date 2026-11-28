@@ -1,50 +1,1380 @@
 {
   "game": "WIN_IT_OWE_IT",
   "items": [
-    {"id": "bet_who_laughs", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Whoever laughs first tonight owes the other a favour. What kind?", "options": ["Loser does it", "Winner chooses", "Both of us"], "seconds": null, "category": "communication", "tags": ["game", "choice"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_games"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-27T00:00:00.000Z", "updatedAt": "2026-09-27T00:00:00.000Z"},
-    {"id": "bet_first_to_ask", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "First one to ask for something owes the other one.", "options": ["Loser does it", "Winner chooses", "Both of us"], "seconds": null, "category": "communication", "tags": ["game", "choice"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_games"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-27T00:00:00.000Z", "updatedAt": "2026-09-27T00:00:00.000Z"},
-    {"id": "bet_longest_kiss", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Bet on who breaks the next kiss first.", "options": ["Loser does it", "Winner chooses", "Both of us"], "seconds": null, "category": "communication", "tags": ["game", "choice"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["comm_flirting"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-27T00:00:00.000Z", "updatedAt": "2026-09-27T00:00:00.000Z"},
-    {"id": "bet_who_blinks", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Stare at each other. First to look away pays.", "options": ["Loser does it", "Winner chooses", "Both of us"], "seconds": null, "category": "communication", "tags": ["game", "choice"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_games"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-27T00:00:00.000Z", "updatedAt": "2026-09-27T00:00:00.000Z"},
-    {"id": "bet_who_texts", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Next time we're apart, whoever texts first pays up.", "options": ["Loser does it", "Winner chooses", "Both of us"], "seconds": null, "category": "communication", "tags": ["game", "choice"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["comm_flirting"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-27T00:00:00.000Z", "updatedAt": "2026-09-27T00:00:00.000Z"},
-    {"id": "bet_who_yawns", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "First to yawn tonight loses, and knows it.", "options": ["Loser does it", "Winner chooses", "Both of us"], "seconds": null, "category": "communication", "tags": ["game", "choice"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_games"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-27T00:00:00.000Z", "updatedAt": "2026-09-27T00:00:00.000Z"},
-    {"id": "bet_guess_number", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Both pick a number. Furthest from the other's pays.", "options": ["Loser does it", "Winner chooses", "Both of us"], "seconds": null, "category": "communication", "tags": ["game", "choice"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_games"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-27T00:00:00.000Z", "updatedAt": "2026-09-27T00:00:00.000Z"},
-    {"id": "bet_who_gives_in", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Bet on who gives in first once the teasing starts.", "options": ["Loser does it", "Winner chooses", "Both of us"], "seconds": null, "category": "communication", "tags": ["game", "choice"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_anticipation"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-27T00:00:00.000Z", "updatedAt": "2026-09-27T00:00:00.000Z"},
-    {"id": "bet_stays_quiet", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Whoever makes a sound first is the one who pays.", "options": ["Loser does it", "Winner chooses", "Both of us"], "seconds": null, "category": "communication", "tags": ["game", "choice"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_anticipation"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-27T00:00:00.000Z", "updatedAt": "2026-09-27T00:00:00.000Z"},
-    {"id": "bet_hands_still", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "First to move their hands loses the round.", "options": ["Loser does it", "Winner chooses", "Both of us"], "seconds": null, "category": "communication", "tags": ["game", "choice"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["power_yielding", "sensory_touch"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-27T00:00:00.000Z", "updatedAt": "2026-09-27T00:00:00.000Z"},
-    {"id": "bet_who_asks_twice", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Whoever asks for the same thing twice tonight owes for it.", "options": ["Loser does it", "Winner chooses", "Both of us"], "seconds": null, "category": "communication", "tags": ["game", "choice"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_words"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-27T00:00:00.000Z", "updatedAt": "2026-09-27T00:00:00.000Z"},
-    {"id": "bet_holds_out", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Bet on who can hold out longest once it starts.", "options": ["Loser does it", "Winner chooses", "Both of us"], "seconds": null, "category": "communication", "tags": ["game", "choice"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-27T00:00:00.000Z", "updatedAt": "2026-09-27T00:00:00.000Z"},
-    {"id": "bet_says_name", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "First to say the other's name out loud pays.", "options": ["Loser does it", "Winner chooses", "Both of us"], "seconds": null, "category": "communication", "tags": ["game", "choice"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_words", "mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-27T00:00:00.000Z", "updatedAt": "2026-09-27T00:00:00.000Z"},
-    {"id": "bet_breaks_rule", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Set one rule for the next hour. Whoever breaks it pays.", "options": ["Loser does it", "Winner chooses", "Both of us"], "seconds": null, "category": "communication", "tags": ["game", "choice"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["power_negotiated"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-27T00:00:00.000Z", "updatedAt": "2026-09-27T00:00:00.000Z"},
-    {"id": "bet_still_wins", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Ten minutes of being teased. Whoever moves first has lost.", "options": ["Loser does it", "Winner chooses", "Both of us"], "seconds": null, "category": "communication", "tags": ["game", "choice"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_anticipation", "power_yielding"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-27T00:00:00.000Z", "updatedAt": "2026-09-27T00:00:00.000Z"},
-    {"id": "bet_asks_out_loud", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Bet on who asks out loud for it first, in plain words.", "options": ["Loser does it", "Winner chooses", "Both of us"], "seconds": null, "category": "communication", "tags": ["game", "choice"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_words", "mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-27T00:00:00.000Z", "updatedAt": "2026-09-27T00:00:00.000Z"},
-    {"id": "bet_all_night", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Whoever gives in first tonight does whatever the other says after.", "options": ["Loser does it", "Winner chooses", "Both of us"], "seconds": null, "category": "communication", "tags": ["game", "choice"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["power_leading", "power_yielding", "mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-27T00:00:00.000Z", "updatedAt": "2026-09-27T00:00:00.000Z"},
-    {"id": "bet_no_stopping", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Bet that neither of us stops this before the other does.", "options": ["Loser does it", "Winner chooses", "Both of us"], "seconds": null, "category": "communication", "tags": ["game", "choice"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-27T00:00:00.000Z", "updatedAt": "2026-09-27T00:00:00.000Z"},
-    {"id": "bet_anything", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Whoever wins this round names anything at all. Agree before you play.", "options": ["Loser does it", "Winner chooses", "Both of us"], "seconds": null, "category": "communication", "tags": ["game", "choice"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["power_negotiated", "mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-27T00:00:00.000Z", "updatedAt": "2026-09-27T00:00:00.000Z"},
-    {"id": "bet_who_looks_away", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Bet on who looks away first with nothing else going on.", "options": ["A compliment, specific", "Five minutes of attention", "Winner names something small"], "seconds": null, "category": "teasing", "tags": ["game", "eyeContact", "dare"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["unpredictable", "romantic"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_games"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_who_says_it_first", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Bet on which of you says the other's name first without meaning to.", "options": ["One honest answer", "One favour, cashed tonight", "Loser goes first at everything"], "seconds": null, "category": "communication", "tags": ["game", "verbal", "laughter"], "intensity": 1, "modes": ["TOGETHER"], "moods": ["unpredictable", "talk"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["comm_flirting"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_who_reaches_out", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Sit near each other and do nothing. Bet on who reaches out first.", "options": ["Ten minutes, their way", "One thing taken off", "Winner sets the next rule"], "seconds": null, "category": "teasing", "tags": ["game", "teasing", "anticipation"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_anticipation"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_guess_the_number", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Both think of a number under ten. Bet on whether they match.", "options": ["Loser answers anything", "Winner chooses the next round", "Both, if it matches"], "seconds": null, "category": "teasing", "tags": ["game", "prediction", "choice"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["unpredictable", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_games"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_who_breaks_quiet", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Five minutes of silence, starting now. Bet on who breaks it.", "options": ["The other one leads", "A confession, out loud", "Winner names the stake later"], "seconds": null, "category": "teasing", "tags": ["game", "dare", "teasing"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_games", "mood_charged", "comm_confessions"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_who_asks_first", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Bet on which of you asks the other for something first tonight.", "options": ["They get it, immediately", "They wait twenty minutes", "They have to ask twice"], "seconds": null, "category": "communication", "tags": ["game", "verbal", "desire"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty", "talk"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_words"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_longest_look", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Stare each other down. Bet on who cannot keep a straight face.", "options": ["A kiss, anywhere they say", "One layer", "One instruction, followed"], "seconds": null, "category": "teasing", "tags": ["game", "eyeContact", "anticipation"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty", "mysterious"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_anticipation", "teasing_instructions"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_who_moves_first", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Hands off for ten minutes while everything else carries on. Bet on who moves first.", "options": ["Ten minutes, their rules", "Two things off", "Winner names anything reasonable"], "seconds": null, "category": "teasing", "tags": ["game", "teasing", "dare"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["naughty", "bold"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_games", "mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_who_says_please", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Bet on who says please first, and means it.", "options": ["They get exactly that", "They get it in ten minutes", "They ask again, properly"], "seconds": null, "category": "power", "tags": ["game", "verbal", "follow"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["naughty", "bold"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_words", "power_yielding"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_who_gets_told", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Bet on which of you would rather be given the instructions tonight.", "options": ["That one follows for an hour", "That one leads instead", "Trade halfway either way"], "seconds": null, "category": "power", "tags": ["game", "instructions", "power"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["naughty", "experimental"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_instructions", "power_yielding"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_who_is_closer", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Bet on which of you is closer to giving in right now.", "options": ["The other one decides", "Five more minutes of waiting", "Winner takes the next round"], "seconds": null, "category": "teasing", "tags": ["game", "anticipation", "teasing"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["naughty", "bold"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_anticipation"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_guess_their_answer", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Each write down what the other wants most tonight. Bet on whether you agree.", "options": ["Both get it", "Winner gets theirs first", "Loser owes an honest answer"], "seconds": null, "category": "communication", "tags": ["game", "prediction", "secrets"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["naughty", "talk"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["comm_confessions"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_who_laughs_under_pressure", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "One of you tries to stay serious while the other does their worst. Bet on the outcome.", "options": ["One layer", "One instruction", "Winner picks the next game"], "seconds": null, "category": "teasing", "tags": ["game", "laughter", "dare"], "intensity": 3, "modes": ["TOGETHER"], "moods": ["unpredictable", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_games", "teasing_instructions"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_who_holds_out", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Ten minutes of being teased, both of you. Bet on who asks for more first.", "options": ["The other runs the hour", "Twenty minutes of waiting", "Winner names it, no limits agreed yet"], "seconds": null, "category": "teasing", "tags": ["game", "anticipation", "slowBurn"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_set_a_rule", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Each set one rule for the next hour. Bet on which of you breaks theirs first.", "options": ["The other sets both rules", "An hour of following", "Winner writes the rule for tomorrow"], "seconds": null, "category": "power", "tags": ["game", "power", "dare"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["bold", "experimental"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["power_negotiated"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_stay_still", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Neither of you may move for five minutes, whatever the other does. Bet on the first to fail.", "options": ["The other one chooses", "Three things off", "Winner takes the whole evening"], "seconds": null, "category": "teasing", "tags": ["game", "dare", "teasing"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_games", "mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_who_says_it_out_loud", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Bet on who says the bolder thing out loud first, unprompted.", "options": ["They get what they asked for", "The other answers in kind", "Loser says theirs anyway"], "seconds": null, "category": "communication", "tags": ["game", "confession", "verbal"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["comm_confessions", "teasing_words"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_who_would_be_watched", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Bet on which of you would rather be watched doing it.", "options": ["That one is, for five minutes", "The other one is instead", "Both, taking turns"], "seconds": null, "category": "teasing", "tags": ["game", "teasing", "eyeContact"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_games", "mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_who_pushed_further", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Bet on which of you would go further tonight if the other only agreed.", "options": ["That one names the plan", "The other names it instead", "Both write one and pick"], "seconds": null, "category": "exploration", "tags": ["game", "novelty", "trust"], "intensity": 4, "modes": ["TOGETHER"], "moods": ["bold", "experimental"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["explore_novelty", "explore_trust"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_all_night_stake", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Bet on who gives in first tonight. Whoever loses does as they are told until morning.", "options": ["Until morning", "Until they ask to stop", "Until the winner is satisfied"], "seconds": null, "category": "power", "tags": ["game", "power", "trust"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold", "experimental"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["power_negotiated", "power_yielding"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_name_anything", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "The winner names anything at all. Agree the limits out loud before either of you stakes.", "options": ["Anything, inside the limits", "Anything, tomorrow instead", "Both name one and trade"], "seconds": null, "category": "power", "tags": ["game", "desire", "trust"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["power_negotiated", "mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_neither_stops", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Bet that neither of you stops this before the other does.", "options": ["The one who stops owes the night", "The one who stops asks properly", "Nobody owes anything"], "seconds": null, "category": "mood", "tags": ["game", "desire", "slowBurn"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["mood_charged", "teasing_anticipation"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_who_lasts_longer", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Both of you, teased in turn for as long as it takes. Bet on who cracks.", "options": ["The other decides everything after", "An hour of waiting", "Winner names it there and then"], "seconds": null, "category": "teasing", "tags": ["game", "anticipation", "dare"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_anticipation", "mood_charged"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_the_unsaid_thing", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Each of you stakes the thing you have never asked for. Bet on whether you wrote the same one.", "options": ["Both happen tonight", "Whichever is bolder happens", "Neither, but both get said"], "seconds": null, "category": "communication", "tags": ["game", "secrets", "confession"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold", "naughty"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["comm_confessions", "comm_fantasies"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_hand_it_over", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Bet on who would hand the evening over entirely, if the other one asked for it now.", "options": ["That one hands it over", "The other does instead", "Both, an hour each"], "seconds": null, "category": "power", "tags": ["game", "power", "switch"], "intensity": 5, "modes": ["TOGETHER"], "moods": ["bold", "experimental"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["power_negotiated", "power_switching"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"},
-    {"id": "bet_who_gives_in_to_teasing", "version": 1, "game": "WIN_IT_OWE_IT", "kind": null, "text": "Tease each other for two minutes, hands where they are. Bet on who asks for more.", "options": ["That one waits ten minutes", "That one gets it at once", "The other one chooses which"], "seconds": null, "category": "teasing", "tags": ["game", "teasing", "anticipation"], "intensity": 2, "modes": ["TOGETHER"], "moods": ["naughty", "unpredictable"], "requiredMutualPreferences": [], "boostedByPreferences": [], "excludedByBoundaries": ["teasing_anticipation", "teasing_games"], "noveltyWeight": 0.5, "repeatCooldownDays": 30, "status": "published", "locale": "en", "createdAt": "2026-09-29T00:00:00.000Z", "updatedAt": "2026-09-29T00:00:00.000Z"}
+    {
+      "id": "bet_001",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Whoever laughs first owes a favour. What kind?",
+      "options": [
+        "A long kiss wherever the winner wants",
+        "Five minutes of undivided attention",
+        "Winner names something small"
+      ],
+      "seconds": null,
+      "category": "teasing",
+      "tags": [
+        "game",
+        "choice"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "teasing_anticipation",
+        "teasing_games"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_002",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Stare contest. First to look away pays.",
+      "options": [
+        "A specific compliment out loud",
+        "Winner chooses the next kiss",
+        "Loser goes first at the next dare"
+      ],
+      "seconds": null,
+      "category": "teasing",
+      "tags": [
+        "game",
+        "eyeContact"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "teasing_anticipation",
+        "teasing_games"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_003",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "First to ask for a kiss owes the other one.",
+      "options": [
+        "They get it immediately",
+        "They wait two minutes",
+        "Winner adds a condition"
+      ],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "game",
+        "kissing"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_004",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Whoever texts first next time we're apart pays.",
+      "options": [
+        "A voice note of what they'd do",
+        "A photo the other requests",
+        "Winner sets a small rule for the night"
+      ],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "game",
+        "message"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_005",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "First to make a sound while being teased pays.",
+      "options": [
+        "Ten minutes of the winner's hands",
+        "One layer of clothing off",
+        "Winner decides where the next kiss lands"
+      ],
+      "seconds": null,
+      "category": "teasing",
+      "tags": [
+        "game",
+        "anticipation"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "teasing_anticipation",
+        "teasing_games"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_006",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Hands still for two minutes of kissing. First to move loses.",
+      "options": [
+        "Loser is undressed one piece",
+        "Winner takes control for five minutes",
+        "Loser has to ask for what they want"
+      ],
+      "seconds": null,
+      "category": "teasing",
+      "tags": [
+        "game",
+        "kissing"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "teasing_anticipation",
+        "teasing_games"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_007",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "First to reach for more than kissing pays.",
+      "options": [
+        "They wait while the other teases",
+        "Winner gets oral for two minutes over clothes",
+        "Loser describes what they wanted out loud"
+      ],
+      "seconds": null,
+      "category": "teasing",
+      "tags": [
+        "game",
+        "desire"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_gentle",
+        "teasing_anticipation",
+        "teasing_games"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_008",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Bet on who gets hard or wet first once touching starts.",
+      "options": [
+        "Winner chooses position for the next round",
+        "Loser has to say how turned on they are",
+        "Winner gets to edge the loser once"
+      ],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "game",
+        "desire"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_009",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "First to ask to come during the next round pays.",
+      "options": [
+        "They have to wait five more minutes",
+        "Winner decides where they come",
+        "Loser edges the winner instead"
+      ],
+      "seconds": null,
+      "category": "teasing",
+      "tags": [
+        "game",
+        "edging",
+        "orgasm"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "teasing_anticipation",
+        "teasing_edging",
+        "teasing_games"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_010",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Whoever breaks eye contact during oral loses.",
+      "options": [
+        "Winner gets to finish however they want",
+        "Loser has to thank them out loud",
+        "Winner adds a finger"
+      ],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "game",
+        "oral",
+        "eyeContact"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "explore_oral_intensity",
+        "mood_charged"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_011",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "First to say please means it—and owes.",
+      "options": [
+        "They get exactly what they asked",
+        "They wait and ask again properly",
+        "Winner sets the pace for ten minutes"
+      ],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "game",
+        "begging",
+        "verbal"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_012",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Bet on who lasts longer being edged.",
+      "options": [
+        "Winner decides when the loser comes",
+        "Loser has to watch the winner come first",
+        "Twenty more minutes of teasing"
+      ],
+      "seconds": null,
+      "category": "teasing",
+      "tags": [
+        "game",
+        "edging"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "teasing_anticipation",
+        "teasing_edging",
+        "teasing_games"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_013",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "First to move while restrained loses the round.",
+      "options": [
+        "Winner keeps them tied longer",
+        "Loser takes ten firm spanks",
+        "Winner chooses oral or penetration next"
+      ],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "game",
+        "bondage",
+        "restraint"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_bondage",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_014",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Whoever comes first without permission pays.",
+      "options": [
+        "They service the other to orgasm",
+        "Winner names a rule for the rest of the night",
+        "Loser stays denied for thirty minutes"
+      ],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "game",
+        "orgasm control"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_015",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Bet on who asks for it rougher first.",
+      "options": [
+        "Winner gives it rougher",
+        "Loser has to say the filthiest thing they want",
+        "Hair pulling or spanking on demand"
+      ],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "game",
+        "rough",
+        "desire"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_016",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "First to break a rule you both set pays.",
+      "options": [
+        "Loser is spanked to the winner's count",
+        "Winner controls the next orgasm entirely",
+        "Loser has to ask for every touch"
+      ],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "game",
+        "power",
+        "spanking"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_impact",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_017",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Whoever gives in first after heavy teasing does as told until morning.",
+      "options": [
+        "Until morning",
+        "Until they use the safeword",
+        "Until the winner is satisfied"
+      ],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "game",
+        "power exchange",
+        "endurance"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_018",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Bet on who would take a facial—or give one.",
+      "options": [
+        "It happens now",
+        "Winner chooses who receives",
+        "Both, taking turns"
+      ],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "game",
+        "facial",
+        "cum play"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_negotiated"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_019",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Whoever lasts longer in bondage with edging wins.",
+      "options": [
+        "Winner sets protocol for an hour",
+        "Loser is denied until tomorrow",
+        "Winner chooses impact or oral as reward"
+      ],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "game",
+        "bondage",
+        "orgasm denial"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_bondage",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding",
+        "teasing_edging"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_020",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Bet on the filthiest thing the other will actually do tonight.",
+      "options": [
+        "If you guessed right, it happens",
+        "If wrong, you do theirs",
+        "Both happen if you're close"
+      ],
+      "seconds": null,
+      "category": "exploration",
+      "tags": [
+        "game",
+        "desire",
+        "secrets"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "explore_novelty",
+        "explore_shared_curiosity",
+        "mood_charged",
+        "power_negotiated"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_021",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "First to blush pays.",
+      "options": [
+        "A longer kiss",
+        "Winner picks the music",
+        "Loser gives a real compliment"
+      ],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "game",
+        "choice"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_022",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Whoever breaks a slow kiss first owes.",
+      "options": [
+        "Restart slower",
+        "Winner chooses where the next kiss is",
+        "Loser keeps eyes open next time"
+      ],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "game",
+        "kissing"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_023",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Coin flip: winner decides the next ten minutes of touching.",
+      "options": [
+        "Above the waist only",
+        "Winner leads entirely",
+        "Clothes on, heat on"
+      ],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "game",
+        "choice"
+      ],
+      "intensity": 1,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_024",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "First to take a piece of clothing off without being told pays.",
+      "options": [
+        "Put it back on",
+        "Winner removes one more",
+        "Loser describes why they did it"
+      ],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "game",
+        "undressing"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_gentle"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_025",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Whoever gets more desperate first—say it out loud—pays.",
+      "options": [
+        "Winner teases for five minutes",
+        "Loser has to wait while winner touches themselves",
+        "Winner chooses over-clothes or under"
+      ],
+      "seconds": null,
+      "category": "teasing",
+      "tags": [
+        "game",
+        "desire"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_gentle",
+        "teasing_anticipation",
+        "teasing_games"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_026",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Silent touching for three minutes. First to speak loses.",
+      "options": [
+        "Winner gets a dare of their choice",
+        "Loser is kissed wherever winner wants",
+        "Winner controls the next song's worth of contact"
+      ],
+      "seconds": null,
+      "category": "teasing",
+      "tags": [
+        "game",
+        "dare"
+      ],
+      "intensity": 2,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "teasing_anticipation",
+        "teasing_games"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_027",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "First to reach for penetration without asking pays.",
+      "options": [
+        "Ask properly then proceed",
+        "Winner edges them instead",
+        "Loser waits fully ready for two minutes"
+      ],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "game",
+        "penetration"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_028",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "During oral: first to thrust or pull away loses.",
+      "options": [
+        "Winner sets the rhythm",
+        "Loser has to apologize and continue",
+        "Winner decides swallow or not later"
+      ],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "game",
+        "oral"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "explore_oral_intensity",
+        "mood_charged"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_029",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Spanking contest—who asks to stop first.",
+      "options": [
+        "Winner gives five more",
+        "Loser gets fucked immediately after",
+        "Winner chooses the implement next time"
+      ],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "game",
+        "spanking"
+      ],
+      "intensity": 3,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "naughty",
+        "unpredictable"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "power_impact",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_030",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Whoever comes first while the other is restrained pays.",
+      "options": [
+        "Loser stays tied for the winner's orgasm",
+        "Winner names a degrading phrase",
+        "Loser services again"
+      ],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "game",
+        "bondage",
+        "orgasm"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_bondage",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_031",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Public dare: first to chicken out of the planned risk pays.",
+      "options": [
+        "Winner chooses the spot",
+        "Loser still has to flash once",
+        "Winner gets car sex decision rights"
+      ],
+      "seconds": null,
+      "category": "exploration",
+      "tags": [
+        "game",
+        "public",
+        "risk"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "explore_novelty",
+        "explore_public",
+        "explore_shared_curiosity",
+        "mood_charged"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_032",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Dirty talk duel—first to laugh or go soft loses.",
+      "options": [
+        "Winner picks the filth level for sex",
+        "Loser has to repeat winner's last line",
+        "Winner controls when they can speak"
+      ],
+      "seconds": null,
+      "category": "communication",
+      "tags": [
+        "game",
+        "dirty talk"
+      ],
+      "intensity": 4,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "comm_flirting",
+        "mood_charged",
+        "teasing_words"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_033",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Endurance: who taps first under continuous teasing.",
+      "options": [
+        "Winner decides release or denial",
+        "Loser is used for the winner's pleasure only",
+        "Safeword ends the bet cleanly"
+      ],
+      "seconds": null,
+      "category": "power",
+      "tags": [
+        "game",
+        "endurance",
+        "teasing"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_leading",
+        "power_negotiated",
+        "power_yielding"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_034",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "Who admits the darker want first.",
+      "options": [
+        "That thing happens if both still agree",
+        "Winner can pass or claim it",
+        "Both write it down and trade"
+      ],
+      "seconds": null,
+      "category": "exploration",
+      "tags": [
+        "game",
+        "secrets",
+        "desire"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "explore_novelty",
+        "explore_shared_curiosity",
+        "mood_charged",
+        "power_negotiated"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "id": "bet_035",
+      "version": 1,
+      "game": "WIN_IT_OWE_IT",
+      "kind": null,
+      "text": "After the intense round: who asks for aftercare first.",
+      "options": [
+        "No loss—both give it",
+        "Winner holds the other",
+        "Talk through limits for next time"
+      ],
+      "seconds": null,
+      "category": "mood",
+      "tags": [
+        "game",
+        "aftercare",
+        "checkIn"
+      ],
+      "intensity": 5,
+      "modes": [
+        "TOGETHER"
+      ],
+      "moods": [
+        "bold",
+        "intense"
+      ],
+      "requiredMutualPreferences": [],
+      "boostedByPreferences": [],
+      "excludedByBoundaries": [
+        "mood_charged",
+        "power_negotiated"
+      ],
+      "noveltyWeight": 0.5,
+      "repeatCooldownDays": 30,
+      "status": "published",
+      "locale": "en",
+      "createdAt": "2026-09-30T00:00:00.000Z",
+      "updatedAt": "2026-09-30T00:00:00.000Z"
+    }
   ]
 }
