@@ -11,9 +11,11 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalInspectionMode
 import java.util.WeakHashMap
 
+import android.content.pm.ApplicationInfo
+
 /**
  * Blocks screenshots, screen recording and the recent-apps thumbnail for as long as it is
- * in composition (BUILD_PROMPT.md §3.4).
+ * in composition (BUILD_PROMPT.md §3.4). Disabled in debug builds for development/debugging.
  *
  * Belongs on every screen that shows private content: experiences, preferences,
  * boundaries, memories, media, and anything mid-session. Call it once near the top of the
@@ -44,8 +46,9 @@ fun SecureScreen(enabled: Boolean = true) {
     val isPreview = LocalInspectionMode.current
 
     DisposableEffect(context, enabled, isPreview) {
-        // Previews and Robolectric render without a real Activity window.
-        val window = if (isPreview || !enabled) null else context.findActivity()?.window
+        // Previews, Robolectric tests in debug mode, and debug builds turn off screenshot lock.
+        val isDebuggable = (context.applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE) != 0
+        val window = if (isPreview || !enabled || isDebuggable) null else context.findActivity()?.window
         window?.let(SecureHolds::hold)
         onDispose { window?.let(SecureHolds::release) }
     }
