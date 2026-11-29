@@ -52,12 +52,12 @@ class StoreSnapshotTest {
         capture("store-packs") {
             StoreContent(StoreUiState(access = LevelAccess.FREE, offers = offers), StoreActions())
         }
-        composeRule.onNodeWithText("Go as far as you like.").assertIsDisplayed()
+        composeRule.onNodeWithText("Unlock the full experience.").assertIsDisplayed()
         // What nobody pays for, first; then each pack with its price once and its own button.
         composeRule.onNodeWithText("Mild and Flirty").assertIsDisplayed()
         composeRule.onNodeWithText("£3.99").assertIsDisplayed()
-        composeRule.onNodeWithText("Unlock Spicy").assertIsDisplayed()
-        composeRule.onNodeWithText("Unlock Extreme").performScrollTo().assertIsDisplayed()
+        composeRule.onNodeWithText("Unlock Spicy Pack").assertIsDisplayed()
+        composeRule.onNodeWithText("Unlock Everything").performScrollTo().assertIsDisplayed()
         // The way out is the bar's back label, in the same place as on every other screen.
         composeRule.onNodeWithContentDescription("Not now").assertExists()
         // Nothing that counts down, expires, or implies it will.
@@ -86,7 +86,7 @@ class StoreSnapshotTest {
     fun arrivingFromALockedLevel() {
         val state = StoreUiState(asked = Intensity.SPICY, access = LevelAccess.FREE, offers = offers)
         capture("store-asked") { StoreContent(state, StoreActions()) }
-        composeRule.onNodeWithText("Spicy, and everything under it.").assertIsDisplayed()
+        composeRule.onNodeWithText("Unlock the full experience.").assertIsDisplayed()
     }
 
     @Test
@@ -106,7 +106,7 @@ class StoreSnapshotTest {
             .assertIsDisplayed()
         // Nobody is sold what they already have: the price is information, with a date, not a button.
         composeRule.onNodeWithText("Open until 14 November, then £3.99").performScrollTo().assertIsDisplayed()
-        assertThat(composeRule.onAllNodesWithText("Unlock Spicy").fetchSemanticsNodes()).isEmpty()
+        assertThat(composeRule.onAllNodesWithText("Unlock Spicy", substring = true).fetchSemanticsNodes()).isEmpty()
     }
 
     @Test
@@ -118,7 +118,7 @@ class StoreSnapshotTest {
         capture("store-owned") { StoreContent(state, StoreActions()) }
         // The ladder, shown: Spicy came with Hot, and only Extreme is still for sale.
         assertThat(composeRule.onAllNodesWithText("Yours, for good.").fetchSemanticsNodes()).hasSize(2)
-        composeRule.onNodeWithText("Unlock Extreme").performScrollTo().assertIsDisplayed()
+        composeRule.onNodeWithText("Unlock Everything").performScrollTo().assertIsDisplayed()
     }
 
     private companion object {

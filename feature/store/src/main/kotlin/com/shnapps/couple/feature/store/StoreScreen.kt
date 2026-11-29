@@ -5,13 +5,10 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -24,6 +21,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.shnapps.couple.core.designsystem.component.CinematicCard
@@ -34,7 +32,6 @@ import com.shnapps.couple.core.designsystem.icon.AfterhoursIcons
 import com.shnapps.couple.core.designsystem.theme.AfterhoursTheme
 import com.shnapps.couple.core.designsystem.theme.EyebrowTextStyle
 import com.shnapps.couple.core.designsystem.theme.ProvideTier
-import com.shnapps.couple.core.designsystem.theme.tierColors
 import com.shnapps.couple.core.model.Intensity
 import com.shnapps.couple.core.ui.ErrorBanner
 import com.shnapps.couple.core.ui.FreeRunBanner
@@ -48,10 +45,8 @@ import com.shnapps.couple.core.ui.onDay
 /**
  * The packs, and what they cost (V2 rule 5).
  *
- * Three cards, a price on each, and a sentence about what is inside. Nothing counts down, nothing
- * is crossed out, nothing is "most popular", and the way out is the same back the rest of the app
- * has. The one thing it goes out of its way to say is what a couple keeps whatever they do: Mild
- * and Flirty, the limits profile, and the safe word, free for ever and with no account.
+ * Modern Paywall Showcase: headline "Unlock the full experience.",
+ * leading with the Everything Bundle (BEST VALUE) hero showcase card, followed by compact single pack options below.
  */
 @Composable
 fun StoreScreen(
@@ -61,8 +56,6 @@ fun StoreScreen(
 ) {
     SecureScreen()
     val state by viewModel.uiState.collectAsStateWithLifecycle()
-    // LocalActivity, not a cast: a Context is not always an Activity, and the purchase flow
-    // needs a real one to launch into.
     val activity = LocalActivity.current
     StoreContent(
         state = state,
@@ -98,15 +91,13 @@ internal fun StoreContent(
     ) {
         ScreenHeading(
             eyebrow = "Afterhours",
-            headline = state.asked?.let { "${it.label}, and everything under it." } ?: "Go as far as you like.",
-            body = "Buy a pack once and it opens every level below it, and it is shared with your " +
-                "partner. No subscription, ever.",
+            headline = "Unlock the full experience.",
+            body = "One-time purchase · Shared with your partner · No subscription",
         )
 
         state.access.freeUntilMillis?.let { FreeRunBanner(untilMillis = it) }
 
-        // What nobody ever pays for, said first and plainly: a store that leads with a price for the
-        // gentle half is one nobody should trust with the rest.
+        // Free Included Banner
         SettingsGroup {
             SettingsRow(
                 icon = AfterhoursIcons.Check,
@@ -116,14 +107,37 @@ internal fun StoreContent(
             )
         }
 
-        for (pack in state.packs) {
-            PackCard(
+        val extremePack = state.packs.firstOrNull { it.level == Intensity.EXTREME }
+        val singlePacks = state.packs.filter { it.level != Intensity.EXTREME }
+
+        // Hero Full-Access Showcase Card (Everything Bundle)
+        extremePack?.let { pack ->
+            HeroPackCard(
                 pack = pack,
-                asked = pack.level == state.asked,
                 busy = state.busy,
                 freeUntilMillis = state.access.freeUntilMillis.takeIf { state.access.freeForNow },
                 onBuy = { actions.onBuy(pack.level) },
             )
+        }
+
+        // Single Packs Section (Hot, Spicy)
+        if (singlePacks.isNotEmpty()) {
+            Text(
+                text = "OR CHOOSE A SINGLE PACK",
+                style = EyebrowTextStyle,
+                color = AfterhoursTheme.colors.textFaint,
+                modifier = Modifier.padding(top = AfterhoursTheme.spacing.xs),
+            )
+
+            for (pack in singlePacks) {
+                SinglePackCard(
+                    pack = pack,
+                    asked = pack.level == state.asked,
+                    busy = state.busy,
+                    freeUntilMillis = state.access.freeUntilMillis.takeIf { state.access.freeForNow },
+                    onBuy = { actions.onBuy(pack.level) },
+                )
+            }
         }
 
         GlowButton(
@@ -143,8 +157,7 @@ internal fun StoreContent(
         state.error?.let { ErrorBanner(message = it.message(), onDismiss = actions.onDismissError) }
 
         Text(
-            text = "Billed once by Google Play. The limits profile, the safe word and the aftercare " +
-                "cards are free, always.",
+            text = "Billed once by Google Play. The limits profile, the safe word and the aftercare cards are free, always.",
             style = MaterialTheme.typography.bodySmall,
             color = AfterhoursTheme.colors.textFaint,
             textAlign = TextAlign.Center,
@@ -154,132 +167,188 @@ internal fun StoreContent(
 }
 
 @Composable
-private fun PackCard(
+private fun HeroPackCard(
     pack: StoreUiState.Pack,
-    asked: Boolean,
-    busy: Boolean,
-    freeUntilMillis: Long?,
-    onBuy: () -> Unit,
-) {
-    // Each pack in its own heat, so what a couple is buying is the colour it will light the room.
-    // Lit only for the pack they came here for: three glowing cards is a smear, and a store that
-    // leans on one of them is the "most popular" badge the brief rules out.
-    ProvideTier(pack.level) { PackCardBody(pack, asked, busy, freeUntilMillis, onBuy) }
-}
-
-@Composable
-private fun PackCardBody(
-    pack: StoreUiState.Pack,
-    asked: Boolean,
     busy: Boolean,
     freeUntilMillis: Long?,
     onBuy: () -> Unit,
 ) {
     val spacing = AfterhoursTheme.spacing
-    CinematicCard(modifier = Modifier.fillMaxWidth(), glowing = asked) {
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.spacedBy(spacing.sm),
-            verticalAlignment = Alignment.CenterVertically,
+    val brass = AfterhoursTheme.colors.brass
+    val openDescription = "Opens " + Intensity.entries.filter { it.level <= pack.level.level }.joinToString(", ") { it.label }
+
+    ProvideTier(pack.level) {
+        CinematicCard(
+            modifier = Modifier
+                .fillMaxWidth()
+                .semantics(mergeDescendants = true) { contentDescription = openDescription },
+            glowing = true,
         ) {
-            Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(spacing.xxs)) {
-                Text(text = "PACK", style = EyebrowTextStyle, color = AfterhoursTheme.colors.textFaint)
-                Text(
-                    text = pack.level.label,
-                    style = MaterialTheme.typography.headlineMedium,
-                    color = MaterialTheme.colorScheme.onSurface,
-                )
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Box(
+                    modifier = Modifier
+                        .clip(MaterialTheme.shapes.extraSmall)
+                        .background(brass.copy(alpha = 0.15f))
+                        .padding(horizontal = spacing.sm, vertical = spacing.xxs),
+                ) {
+                    Text(
+                        text = "BEST VALUE",
+                        style = EyebrowTextStyle.copy(fontSize = 10.sp, letterSpacing = 1.5.sp),
+                        color = brass,
+                    )
+                }
+                HeatFlames(count = pack.level.level, height = FLAMES)
             }
-            HeatFlames(count = pack.level.level, height = FLAMES)
-        }
-        Text(
-            text = contents(pack.level),
-            style = MaterialTheme.typography.bodyMedium,
-            color = AfterhoursTheme.colors.textMuted,
-        )
-        Opens(upTo = pack.level)
-        when {
-            pack.owned -> Owned()
-            freeUntilMillis != null -> Text(
-                text = buildString {
-                    append("Open until ${onDay(freeUntilMillis)}")
-                    pack.price?.let { append(", then $it") }
-                },
+
+            Text(
+                text = "Everything Bundle",
+                style = MaterialTheme.typography.headlineMedium,
+                color = MaterialTheme.colorScheme.onSurface,
+            )
+
+            pack.price?.let { priceText ->
+                Row(
+                    horizontalArrangement = Arrangement.spacedBy(spacing.xs),
+                    verticalAlignment = Alignment.Bottom,
+                ) {
+                    Text(
+                        text = priceText,
+                        style = MaterialTheme.typography.headlineSmall,
+                        color = AfterhoursTheme.colors.brassBright,
+                    )
+                    Text(
+                        text = "one-time",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = AfterhoursTheme.colors.textMuted,
+                        modifier = Modifier.padding(bottom = spacing.xxs),
+                    )
+                }
+            }
+
+            Text(
+                text = "Unlocks Extreme, Hot & Spicy cards across all 7 games. Yours for good.",
                 style = MaterialTheme.typography.bodyMedium,
                 color = AfterhoursTheme.colors.textMuted,
             )
-            else -> Purchase(price = pack.price, label = pack.level.label, busy = busy, onBuy = onBuy)
+
+            when {
+                pack.owned -> Owned()
+                freeUntilMillis != null -> Text(
+                    text = buildString {
+                        append("Open until ${onDay(freeUntilMillis)}")
+                        pack.price?.let { append(", then $it") }
+                    },
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = AfterhoursTheme.colors.textMuted,
+                )
+                else -> GlowButton(
+                    text = "Unlock Everything",
+                    onClick = onBuy,
+                    enabled = !busy,
+                    leadingIcon = AfterhoursIcons.Spark,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            }
         }
     }
 }
 
-/** Which levels the pack opens: a chip each, in that level's own colour, so the ladder is visible. */
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun Opens(upTo: Intensity) {
+private fun SinglePackCard(
+    pack: StoreUiState.Pack,
+    asked: Boolean,
+    busy: Boolean,
+    freeUntilMillis: Long?,
+    onBuy: () -> Unit,
+) {
     val spacing = AfterhoursTheme.spacing
-    FlowRow(
-        modifier = Modifier
-            .fillMaxWidth()
-            .semantics(mergeDescendants = true) {
-                contentDescription = "Opens " + Intensity.entries.filter { it.level <= upTo.level }
-                    .joinToString(", ") { it.label }
-            },
-        horizontalArrangement = Arrangement.spacedBy(spacing.xs),
-        verticalArrangement = Arrangement.spacedBy(spacing.xs),
-    ) {
-        for (level in Intensity.entries.filter { it.level <= upTo.level }) {
-            val colors = tierColors(level)
+    val openDescription = "Opens " + Intensity.entries.filter { it.level <= pack.level.level }.joinToString(", ") { it.label }
+    val title = when (pack.level) {
+        Intensity.HOT -> "Hot Pack"
+        Intensity.SPICY -> "Spicy Pack"
+        else -> "${pack.level.label} Pack"
+    }
+    val subtitle = when (pack.level) {
+        Intensity.HOT -> "Unlocks Hot & Spicy cards in all 7 games"
+        Intensity.SPICY -> "Unlocks Spicy cards in all 7 games"
+        else -> "Every ${pack.level.label} card, in all seven games."
+    }
+
+    ProvideTier(pack.level) {
+        CinematicCard(
+            modifier = Modifier
+                .fillMaxWidth()
+                .semantics(mergeDescendants = true) { contentDescription = openDescription },
+            glowing = asked,
+        ) {
             Row(
-                modifier = Modifier
-                    .clip(MaterialTheme.shapes.extraLarge)
-                    .background(colors.accent.copy(alpha = CHIP_FILL))
-                    .padding(horizontal = spacing.item, vertical = spacing.xs),
-                horizontalArrangement = Arrangement.spacedBy(spacing.xs + spacing.xxs),
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                Box(modifier = Modifier.size(DOT).clip(CircleShape).background(colors.accent))
-                Text(
-                    text = level.label,
-                    style = MaterialTheme.typography.labelMedium,
-                    color = colors.onDark,
-                    maxLines = 1,
-                )
+                Column(
+                    modifier = Modifier.weight(1f),
+                    verticalArrangement = Arrangement.spacedBy(spacing.xxs),
+                ) {
+                    Text(
+                        text = title,
+                        style = MaterialTheme.typography.titleMedium,
+                        color = MaterialTheme.colorScheme.onSurface,
+                    )
+                    Text(
+                        text = subtitle,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = AfterhoursTheme.colors.textMuted,
+                    )
+                }
+                HeatFlames(count = pack.level.level, height = FLAMES)
             }
-        }
-    }
-}
 
-/** The price, once and large, and what kind of purchase it is, then the button. */
-@Composable
-private fun Purchase(price: String?, label: String, busy: Boolean, onBuy: () -> Unit) {
-    val spacing = AfterhoursTheme.spacing
-    Column(verticalArrangement = Arrangement.spacedBy(spacing.item)) {
-        price?.let {
-            Row(
-                horizontalArrangement = Arrangement.spacedBy(spacing.sm),
-                verticalAlignment = Alignment.Bottom,
-            ) {
-                Text(
-                    text = it,
-                    style = MaterialTheme.typography.headlineMedium,
-                    color = MaterialTheme.colorScheme.onSurface,
-                )
-                Text(
-                    text = "one-time, shared with your partner",
-                    style = MaterialTheme.typography.bodySmall,
+            when {
+                pack.owned -> Owned()
+                freeUntilMillis != null -> Text(
+                    text = buildString {
+                        append("Open until ${onDay(freeUntilMillis)}")
+                        pack.price?.let { append(", then $it") }
+                    },
+                    style = MaterialTheme.typography.bodyMedium,
                     color = AfterhoursTheme.colors.textMuted,
-                    modifier = Modifier.padding(bottom = spacing.xs),
                 )
+                else -> Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    pack.price?.let { priceText ->
+                        Row(
+                            horizontalArrangement = Arrangement.spacedBy(spacing.xs),
+                            verticalAlignment = Alignment.Bottom,
+                        ) {
+                            Text(
+                                text = priceText,
+                                style = MaterialTheme.typography.titleMedium,
+                                color = AfterhoursTheme.colors.brassBright,
+                            )
+                            Text(
+                                text = "one-time",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = AfterhoursTheme.colors.textMuted,
+                            )
+                        }
+                    }
+                    GlowButton(
+                        text = "Unlock ${pack.level.label} Pack",
+                        onClick = onBuy,
+                        enabled = !busy,
+                        leadingIcon = AfterhoursIcons.Spark,
+                    )
+                }
             }
         }
-        GlowButton(
-            text = "Unlock $label",
-            onClick = onBuy,
-            enabled = !busy,
-            leadingIcon = AfterhoursIcons.Spark,
-            modifier = Modifier.fillMaxWidth(),
-        )
     }
 }
 
@@ -303,18 +372,8 @@ private fun Owned() {
     }
 }
 
-/** What each pack is, in one sentence. */
-private fun contents(level: Intensity): String = when (level) {
-    Intensity.SPICY -> "Every Spicy card, in all seven games."
-    Intensity.HOT -> "Every Hot and Spicy card, in all seven games."
-    Intensity.EXTREME -> "The furthest it goes. Everything, in all seven games."
-    else -> "Free, always."
-}
-
 private val FLAMES = 18.dp
-private val DOT = 8.dp
 private val OWNED_ICON = 20.dp
-private const val CHIP_FILL = 0.14f
 
 private fun StoreError.message(): String = when (this) {
     StoreError.OFFLINE -> "You're offline. Buying needs the network."
