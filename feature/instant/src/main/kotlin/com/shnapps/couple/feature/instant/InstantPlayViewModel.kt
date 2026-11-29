@@ -330,7 +330,7 @@ class InstantPlayViewModel @Inject constructor(
     }
 
     fun turnUp(tier: Intensity) {
-        _uiState.update { it.copy(offeringHotter = null, sheet = null) }
+        _uiState.update { it.copy(offeringHotter = null, sheet = null, lockedLevel = null, lockedPrice = null) }
         viewModelScope.launch {
             instant.setTier(tier)
             advance()

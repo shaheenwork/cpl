@@ -306,7 +306,7 @@ private fun Owned() {
 /** What each pack is, in one sentence. */
 private fun contents(level: Intensity): String = when (level) {
     Intensity.SPICY -> "Every Spicy card, in all seven games."
-    Intensity.HOT -> "Every Hot card, in all seven games."
+    Intensity.HOT -> "Every Hot and Spicy card, in all seven games."
     Intensity.EXTREME -> "The furthest it goes. Everything, in all seven games."
     else -> "Free, always."
 }

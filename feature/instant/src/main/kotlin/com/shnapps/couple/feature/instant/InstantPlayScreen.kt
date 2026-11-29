@@ -171,13 +171,11 @@ private fun BoxScope.DeckSheets(state: InstantPlayUiState, actions: DeckActions)
         title = "How far tonight",
     ) {
         TierPicker(
-            selected = state.tier,
+            selected = state.lockedLevel ?: state.tier,
             onTier = actions.onTier,
             locked = state.access.locked.toSet(),
-            onLocked = { level ->
-                actions.onCloseSheet()
-                actions.onLocked(level)
-            },
+            onLocked = actions.onLocked,
+            lockedPrice = state.lockedPrice,
         )
     }
     AfterhoursSheet(visible = state.sheet == DeckSheet.LANES, onDismiss = actions.onCloseSheet, title = "A lane") {

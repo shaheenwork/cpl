@@ -175,7 +175,7 @@ class HomeViewModel @Inject constructor(
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MS), HomeUiState())
 
     fun setTier(tier: Intensity) {
-        local.update { it.copy(tier = tier) }
+        local.update { it.copy(tier = tier, lockedLevel = null, lockedPrice = null) }
         viewModelScope.launch { instant.setTier(tier) }
     }
 

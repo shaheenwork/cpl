@@ -39,6 +39,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.shnapps.couple.core.designsystem.component.GlowButton
 import com.shnapps.couple.core.designsystem.component.HeatFlames
 import com.shnapps.couple.core.designsystem.component.bloom
 import com.shnapps.couple.core.designsystem.icon.AfterhoursIcons
@@ -82,6 +83,7 @@ fun TierPicker(
     modifier: Modifier = Modifier,
     locked: Set<Intensity> = emptySet(),
     onLocked: (Intensity) -> Unit = {},
+    lockedPrice: String? = null,
 ) {
     val spacing = AfterhoursTheme.spacing
     val named = LocalDensity.current.fontScale <= NAMES_UP_TO
@@ -110,10 +112,13 @@ fun TierPicker(
         }
         HeatBar(selected = selected)
 
+        val isLargeFont = LocalDensity.current.fontScale > NAMES_UP_TO
+        val isLocked = selected in locked
         val ownTier = tierColors(selected)
+        val brassColor = AfterhoursTheme.colors.brass
         val cardShape = MaterialTheme.shapes.medium
         val animateBorderColor by animateColorAsState(
-            targetValue = ownTier.rim.copy(alpha = 0.45f),
+            targetValue = if (isLocked) brassColor.copy(alpha = 0.65f) else ownTier.rim.copy(alpha = 0.45f),
             animationSpec = decorativeTween(
                 AfterhoursTheme.motion.standard,
                 AfterhoursTheme.reduceMotion,
@@ -125,25 +130,32 @@ fun TierPicker(
         Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(top = spacing.xs)
+                .padding(top = spacing.xxs)
                 .clip(cardShape)
                 .background(MaterialTheme.colorScheme.surfaceContainerHigh)
                 .border(spacing.hairline, animateBorderColor, cardShape)
-                .padding(spacing.md),
+                .padding(horizontal = spacing.md, vertical = if (isLargeFont) spacing.xs else spacing.sm),
         ) {
             Column(
-                verticalArrangement = Arrangement.spacedBy(spacing.xs),
+                verticalArrangement = Arrangement.spacedBy(if (isLargeFont) spacing.xxs else spacing.xs),
             ) {
                 Box(
                     modifier = Modifier
                         .clip(MaterialTheme.shapes.extraSmall)
-                        .background(ownTier.accent.copy(alpha = 0.15f))
+                        .background(if (isLocked) brassColor.copy(alpha = 0.15f) else ownTier.accent.copy(alpha = 0.15f))
+                        .then(
+                            if (isLocked) {
+                                Modifier.border(spacing.hairline, brassColor.copy(alpha = 0.4f), MaterialTheme.shapes.extraSmall)
+                            } else {
+                                Modifier
+                            },
+                        )
                         .padding(horizontal = spacing.sm, vertical = spacing.xxs),
                 ) {
                     Text(
-                        text = "${selected.label.uppercase()} · LEVEL ${selected.level}",
+                        text = if (isLocked) "🔒 ${selected.label.uppercase()} · LOCKED" else "${selected.label.uppercase()} · LEVEL ${selected.level}",
                         style = EyebrowTextStyle.copy(fontSize = 10.sp, letterSpacing = 1.5.sp),
-                        color = ownTier.onDark,
+                        color = if (isLocked) brassColor else ownTier.onDark,
                     )
                 }
 
@@ -151,19 +163,50 @@ fun TierPicker(
                     text = selected.heading,
                     style = TeaseTextStyle.copy(
                         fontWeight = FontWeight.SemiBold,
-                        fontSize = 19.sp,
-                        lineHeight = 25.sp,
+                        fontSize = if (isLargeFont) 14.sp else 18.sp,
+                        lineHeight = if (isLargeFont) 18.sp else 24.sp,
                     ),
                     color = MaterialTheme.colorScheme.onSurface,
+                    maxLines = if (isLargeFont) 1 else Int.MAX_VALUE,
+                    overflow = TextOverflow.Ellipsis,
                 )
-                Text(
-                    text = selected.subheading,
-                    style = MaterialTheme.typography.bodyMedium.copy(
-                        fontSize = 14.sp,
-                        lineHeight = 20.sp,
-                    ),
-                    color = AfterhoursTheme.colors.textMuted,
-                )
+                if (!isLargeFont) {
+                    Text(
+                        text = selected.subheading,
+                        style = MaterialTheme.typography.bodyMedium.copy(
+                            fontSize = 14.sp,
+                            lineHeight = 20.sp,
+                        ),
+                        color = AfterhoursTheme.colors.textMuted,
+                    )
+                }
+
+                if (isLocked) {
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(top = spacing.xxs)
+                            .clip(MaterialTheme.shapes.small)
+                            .background(brassColor.copy(alpha = 0.08f))
+                            .border(spacing.hairline, brassColor.copy(alpha = 0.35f), MaterialTheme.shapes.small)
+                            .padding(spacing.sm),
+                    ) {
+                        Text(
+                            text = lockedTeaser(selected),
+                            style = MaterialTheme.typography.labelMedium,
+                            color = AfterhoursTheme.colors.brassBright,
+                        )
+                    }
+
+                    GlowButton(
+                        text = lockedPrice?.let { "Unlock ${selected.label} — $it" } ?: "Unlock ${selected.label}",
+                        onClick = { onLocked(selected) },
+                        leadingIcon = AfterhoursIcons.Spark,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(top = spacing.xs),
+                    )
+                }
             }
         }
     }
@@ -193,7 +236,7 @@ private fun Cell(
 
     val fill by animateColorAsState(
         targetValue = if (isSelected) {
-            own.accent.copy(alpha = SELECTED_FILL)
+            if (locked) colors.brass.copy(alpha = SELECTED_FILL) else own.accent.copy(alpha = SELECTED_FILL)
         } else {
             colors.textMuted.copy(alpha = IDLE_FILL)
         },
@@ -202,7 +245,7 @@ private fun Cell(
     )
     val edge by animateColorAsState(
         targetValue = if (isSelected) {
-            own.rim.copy(alpha = SELECTED_EDGE)
+            if (locked) colors.brass.copy(alpha = 0.8f) else own.rim.copy(alpha = SELECTED_EDGE)
         } else {
             colors.textMuted.copy(alpha = IDLE_EDGE)
         },
@@ -210,7 +253,11 @@ private fun Cell(
         label = "cellEdge",
     )
     val name by animateColorAsState(
-        targetValue = if (isSelected) own.onDark else colors.textFaint,
+        targetValue = if (isSelected) {
+            if (locked) colors.brass else own.onDark
+        } else {
+            colors.textFaint
+        },
         animationSpec = standard,
         label = "cellName",
     )
@@ -366,3 +413,10 @@ private val LOCK = 14.dp
 private val BAR = 6.dp
 private val EMBER = 14.dp
 private val RING = 3.dp
+
+private fun lockedTeaser(level: Intensity): String = when (level) {
+    Intensity.SPICY -> "🔥 Unlocks Spicy cards across all 7 games · Yours for good"
+    Intensity.HOT -> "🔥 Unlocks Hot & Spicy cards across all 7 games · Yours for good"
+    Intensity.EXTREME -> "🔥 Full Access Bundle · Unlocks Extreme, Hot & Spicy cards across all 7 games"
+    else -> "🔥 Unlocks ${level.label} cards across all 7 games · Yours for good"
+}

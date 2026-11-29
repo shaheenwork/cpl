@@ -21,6 +21,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.semantics.Role
@@ -44,7 +45,6 @@ import com.shnapps.couple.core.ui.ChoiceRow
 import com.shnapps.couple.core.ui.Entrance
 import com.shnapps.couple.core.ui.ErrorBanner
 import com.shnapps.couple.core.ui.FreeRunBanner
-import com.shnapps.couple.core.ui.LockedLevelCard
 import com.shnapps.couple.core.ui.ScreenHeading
 import com.shnapps.couple.core.ui.ScreenScaffold
 import com.shnapps.couple.core.ui.SecureScreen
@@ -199,24 +199,16 @@ internal fun HomeContent(state: HomeUiState, actions: HomeActions, modifier: Mod
             // How far tonight goes belongs with the room it sets, directly under the toggle.
             Entrance(index = 2) {
                 TierPicker(
-                    selected = state.tier,
+                    selected = state.lockedLevel ?: state.tier,
                     onTier = actions.onTier,
                     locked = state.access.locked.toSet(),
                     onLocked = actions.onLockedTier,
+                    lockedPrice = state.lockedPrice,
                 )
             }
 
-            // What a locked level costs, said where the tap happened and nowhere else.
-            state.lockedLevel?.let { level ->
-                Entrance(index = 2) {
-                    LockedLevelCard(
-                        level = level,
-                        price = state.lockedPrice,
-                        onUnlock = { actions.onStore(level) },
-                        onDismiss = actions.onDismissLocked,
-                    )
-                }
-            }
+            val lockedTier = state.lockedLevel
+            val playSectionModifier = if (lockedTier != null) Modifier.alpha(0.65f) else Modifier
 
             // Every way to start is a named row (D-150). There used to be a Play Now button under
             // this list that started something the list did not contain: a deck of cards, with no
@@ -233,18 +225,38 @@ internal fun HomeContent(state: HomeUiState, actions: HomeActions, modifier: Mod
                         title = "Cards",
                         // The heat said in its own word, so what the row will do is what the picker
                         // above it says: it is not a promise that everything will be that hot.
-                        subtitle = "One dare at a time. Six a round, up to ${state.tier.label}.",
+                        subtitle = if (lockedTier != null) {
+                            "🔒 Unlocks with ${lockedTier.label}"
+                        } else {
+                            "One dare at a time. Six a round, up to ${state.tier.label}."
+                        },
                         icon = AfterhoursIcons.CardBack,
-                        lit = true,
-                        onClick = actions.onCards,
+                        lit = lockedTier == null,
+                        locked = lockedTier != null,
+                        onClick = if (lockedTier != null) {
+                            { actions.onLockedTier(lockedTier) }
+                        } else {
+                            actions.onCards
+                        },
+                        modifier = playSectionModifier,
                     )
                     // Not one of the games in the catalogue: it is a plan over the whole of it, so
                     // it has no entry in games.json (M5).
                     ChoiceRow(
                         title = "Game Night",
-                        subtitle = "A guided evening: warm up, build, peak, then land.",
+                        subtitle = if (lockedTier != null) {
+                            "🔒 Unlocks with ${lockedTier.label}"
+                        } else {
+                            "A guided evening: warm up, build, peak, then land."
+                        },
                         icon = AfterhoursIcons.Clock,
-                        onClick = actions.onGameNight,
+                        locked = lockedTier != null,
+                        onClick = if (lockedTier != null) {
+                            { actions.onLockedTier(lockedTier) }
+                        } else {
+                            actions.onGameNight
+                        },
+                        modifier = playSectionModifier,
                     )
                 }
                 state.games.forEach { game ->
@@ -253,13 +265,21 @@ internal fun HomeContent(state: HomeUiState, actions: HomeActions, modifier: Mod
                         // Every game the app ships can be played a phone each now. The note stays
                         // for the next one that cannot: a round where something is private and
                         // only one of them is asked would strand the other phone (§12).
-                        subtitle = if (state.mode == Mode.APART && !game.playableApart) {
+                        subtitle = if (lockedTier != null) {
+                            "🔒 Unlocks with ${lockedTier.label}"
+                        } else if (state.mode == Mode.APART && !game.playableApart) {
                             "${game.tagline} · One phone between you"
                         } else {
                             game.tagline
                         },
                         icon = AfterhoursIcons.Spark,
-                        onClick = { actions.onPlay(game.id) },
+                        locked = lockedTier != null,
+                        onClick = if (lockedTier != null) {
+                            { actions.onLockedTier(lockedTier) }
+                        } else {
+                            { actions.onPlay(game.id) }
+                        },
+                        modifier = playSectionModifier,
                     )
                 }
             }
