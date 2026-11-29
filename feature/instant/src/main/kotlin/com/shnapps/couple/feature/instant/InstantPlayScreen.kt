@@ -175,6 +175,10 @@ private fun BoxScope.DeckSheets(state: InstantPlayUiState, actions: DeckActions)
             onTier = actions.onTier,
             locked = state.access.locked.toSet(),
             onLocked = actions.onLocked,
+            onUnlock = {
+                actions.onCloseSheet()
+                actions.onStore()
+            },
             lockedPrice = state.lockedPrice,
         )
     }

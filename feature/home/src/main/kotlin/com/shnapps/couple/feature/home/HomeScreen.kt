@@ -203,6 +203,7 @@ internal fun HomeContent(state: HomeUiState, actions: HomeActions, modifier: Mod
                     onTier = actions.onTier,
                     locked = state.access.locked.toSet(),
                     onLocked = actions.onLockedTier,
+                    onUnlock = { level -> actions.onStore(level) },
                     lockedPrice = state.lockedPrice,
                 )
             }
@@ -234,7 +235,7 @@ internal fun HomeContent(state: HomeUiState, actions: HomeActions, modifier: Mod
                         lit = lockedTier == null,
                         locked = lockedTier != null,
                         onClick = if (lockedTier != null) {
-                            { actions.onLockedTier(lockedTier) }
+                            { actions.onStore(lockedTier) }
                         } else {
                             actions.onCards
                         },
@@ -252,7 +253,7 @@ internal fun HomeContent(state: HomeUiState, actions: HomeActions, modifier: Mod
                         icon = AfterhoursIcons.Clock,
                         locked = lockedTier != null,
                         onClick = if (lockedTier != null) {
-                            { actions.onLockedTier(lockedTier) }
+                            { actions.onStore(lockedTier) }
                         } else {
                             actions.onGameNight
                         },
@@ -275,7 +276,7 @@ internal fun HomeContent(state: HomeUiState, actions: HomeActions, modifier: Mod
                         icon = AfterhoursIcons.Spark,
                         locked = lockedTier != null,
                         onClick = if (lockedTier != null) {
-                            { actions.onLockedTier(lockedTier) }
+                            { actions.onStore(lockedTier) }
                         } else {
                             { actions.onPlay(game.id) }
                         },

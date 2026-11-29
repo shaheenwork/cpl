@@ -83,6 +83,7 @@ fun TierPicker(
     modifier: Modifier = Modifier,
     locked: Set<Intensity> = emptySet(),
     onLocked: (Intensity) -> Unit = {},
+    onUnlock: (Intensity) -> Unit = onLocked,
     lockedPrice: String? = null,
 ) {
     val spacing = AfterhoursTheme.spacing
@@ -200,7 +201,7 @@ fun TierPicker(
 
                     GlowButton(
                         text = lockedPrice?.let { "Unlock ${selected.label} — $it" } ?: "Unlock ${selected.label}",
-                        onClick = { onLocked(selected) },
+                        onClick = { onUnlock(selected) },
                         leadingIcon = AfterhoursIcons.Spark,
                         modifier = Modifier
                             .fillMaxWidth()
