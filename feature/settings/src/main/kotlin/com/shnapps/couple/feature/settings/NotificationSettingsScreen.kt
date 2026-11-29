@@ -16,6 +16,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.shnapps.couple.core.designsystem.component.CinematicCard
 import com.shnapps.couple.core.designsystem.theme.AfterhoursTheme
 import com.shnapps.couple.core.designsystem.theme.EyebrowTextStyle
+import com.shnapps.couple.core.designsystem.theme.ProvideTier
 import com.shnapps.couple.core.model.QuietHours
 import com.shnapps.couple.core.ui.BackRow
 import com.shnapps.couple.core.ui.ErrorBanner
@@ -38,17 +39,19 @@ fun NotificationSettingsScreen(
 ) {
     SecureScreen()
     val state by viewModel.uiState.collectAsStateWithLifecycle()
-    NotificationSettingsContent(
-        state = state,
-        actions = NotificationSettingsActions(
-            onEnabled = viewModel::setEnabled,
-            onShowContent = viewModel::setShowContent,
-            onQuietHours = viewModel::setQuietHours,
-            onDismissError = viewModel::dismissError,
-            onBack = onBack,
-        ),
-        modifier = modifier,
-    )
+    ProvideTier(state.tier) {
+        NotificationSettingsContent(
+            state = state,
+            actions = NotificationSettingsActions(
+                onEnabled = viewModel::setEnabled,
+                onShowContent = viewModel::setShowContent,
+                onQuietHours = viewModel::setQuietHours,
+                onDismissError = viewModel::dismissError,
+                onBack = onBack,
+            ),
+            modifier = modifier,
+        )
+    }
 }
 
 /** Everything this screen can do, gathered so the content stays easy to preview. */

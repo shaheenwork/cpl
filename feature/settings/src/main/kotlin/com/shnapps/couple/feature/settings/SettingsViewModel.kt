@@ -8,8 +8,10 @@ import com.shnapps.couple.core.data.account.AccountRepository
 import com.shnapps.couple.core.data.auth.AuthRepository
 import com.shnapps.couple.core.data.billing.BillingRepository
 import com.shnapps.couple.core.data.couple.CoupleRepository
+import com.shnapps.couple.core.data.instant.InstantPlayRepository
 import com.shnapps.couple.core.model.AppLockMode
 import com.shnapps.couple.core.model.Entitlement
+import com.shnapps.couple.core.model.Intensity
 import com.shnapps.couple.core.security.AppLockManager
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -32,6 +34,8 @@ data class SettingsUiState(
     val email: String? = null,
     val paired: Boolean = false,
     val entitlement: Entitlement = Entitlement(),
+    /** How far tonight goes: the heat level tier selected on home. */
+    val tier: Intensity = Intensity.DEFAULT,
     /** Whether the app lock is on, and how it opens: the one fact its row shows before it is opened. */
     val lock: AppLockMode = AppLockMode.OFF,
     val exporting: Boolean = false,
@@ -57,6 +61,7 @@ data class SettingsUiState(
 class SettingsViewModel @Inject constructor(
     private val account: AccountRepository,
     private val couples: CoupleRepository,
+    private val instant: InstantPlayRepository,
     appLock: AppLockManager,
     auth: AuthRepository,
     billing: BillingRepository,
@@ -68,16 +73,16 @@ class SettingsViewModel @Inject constructor(
         local,
         auth.currentProfile,
         auth.authState,
-        billing.entitlement,
-        appLock.lockMode,
-    ) { state, profile, user, tier, lock ->
+        combine(billing.entitlement, appLock.lockMode, instant.tier, ::Triple),
+    ) { state, profile, user, (entitlement, lock, tier) ->
         state.copy(
             email = user?.email,
             // The profile catches up with an unpairing a moment after the call returns. Until it
             // does, the screen has been told the pair is gone, and says so rather than disagreeing.
             paired = profile?.coupleId != null && !state.unpaired,
-            entitlement = tier,
+            entitlement = entitlement,
             lock = lock,
+            tier = tier,
         )
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MS), SettingsUiState())
 

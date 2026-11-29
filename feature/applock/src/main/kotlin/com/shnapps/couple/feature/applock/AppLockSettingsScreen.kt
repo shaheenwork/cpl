@@ -37,6 +37,7 @@ import com.shnapps.couple.core.ui.AfterhoursSheet
 import com.shnapps.couple.core.ui.ScreenScaffold
 import com.shnapps.couple.core.ui.SecureScreen
 import com.shnapps.couple.core.ui.SettingsGroup
+import com.shnapps.couple.core.designsystem.theme.ProvideTier
 import com.shnapps.couple.core.ui.SettingsRow
 import com.shnapps.couple.core.ui.SettingsSwitchRow
 import com.shnapps.couple.core.ui.SettingsTone
@@ -68,20 +69,22 @@ fun AppLockSettingsScreen(
         }
     }
 
-    AppLockSettingsContent(
-        state = state,
-        sensor = sensor,
-        actions = AppLockSettingsActions(
-            onBack = onBack,
-            onSetUp = onSetUp,
-            onAsk = viewModel::ask,
-            onCancel = viewModel::cancel,
-            onPin = viewModel::onPin,
-            onSubmit = viewModel::submit,
-            onBiometric = viewModel::setBiometric,
-        ),
-        modifier = modifier,
-    )
+    ProvideTier(state.tier) {
+        AppLockSettingsContent(
+            state = state,
+            sensor = sensor,
+            actions = AppLockSettingsActions(
+                onBack = onBack,
+                onSetUp = onSetUp,
+                onAsk = viewModel::ask,
+                onCancel = viewModel::cancel,
+                onPin = viewModel::onPin,
+                onSubmit = viewModel::submit,
+                onBiometric = viewModel::setBiometric,
+            ),
+            modifier = modifier,
+        )
+    }
 }
 
 internal data class AppLockSettingsActions(

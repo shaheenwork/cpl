@@ -2,7 +2,9 @@ package com.shnapps.couple.feature.applock
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.shnapps.couple.core.data.instant.InstantPlayRepository
 import com.shnapps.couple.core.model.AppLockMode
+import com.shnapps.couple.core.model.Intensity
 import com.shnapps.couple.core.security.AppLockManager
 import com.shnapps.couple.core.security.PinRules
 import dagger.hilt.android.lifecycle.HiltViewModel
@@ -21,6 +23,8 @@ enum class LockGate { TURN_OFF, CHANGE_PIN }
 data class AppLockSettingsUiState(
     /** Null until the store has said: never a guess drawn on the first frame (D-027). */
     val mode: AppLockMode? = null,
+    /** How far tonight goes: the heat level tier selected on home. */
+    val tier: Intensity = Intensity.DEFAULT,
     /** Which change is waiting for the PIN, or null when nothing is being asked. */
     val asking: LockGate? = null,
     val pin: String = "",
@@ -46,12 +50,13 @@ data class AppLockSettingsUiState(
 @HiltViewModel
 class AppLockSettingsViewModel @Inject constructor(
     private val appLock: AppLockManager,
+    private val instant: InstantPlayRepository,
 ) : ViewModel() {
 
     private val local = MutableStateFlow(AppLockSettingsUiState())
 
-    val uiState: StateFlow<AppLockSettingsUiState> = combine(appLock.lockMode, local) { mode, state ->
-        state.copy(mode = mode)
+    val uiState: StateFlow<AppLockSettingsUiState> = combine(appLock.lockMode, instant.tier, local) { mode, tier, state ->
+        state.copy(mode = mode, tier = tier)
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MS), AppLockSettingsUiState())
 
     fun ask(gate: LockGate) = local.update { it.copy(asking = gate, pin = "", error = null) }

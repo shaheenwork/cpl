@@ -17,6 +17,8 @@ import com.shnapps.couple.core.testing.FakeCoupleRepository
 import com.shnapps.couple.core.testing.MainDispatcherRule
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.launch
+import com.shnapps.couple.core.model.Intensity
+import com.shnapps.couple.core.testing.FakeInstantPlayRepository
 import kotlinx.coroutines.test.TestScope
 import kotlinx.coroutines.test.UnconfinedTestDispatcher
 import kotlinx.coroutines.test.advanceUntilIdle
@@ -37,6 +39,7 @@ class SettingsViewModelTest {
 
     private val account = FakeAccountRepository()
     private val couples = FakeCoupleRepository()
+    private val instant = FakeInstantPlayRepository()
     private val auth = FakeAuthRepository()
     private val billing = FakeBillingRepository()
     private val directory = File("exports")
@@ -45,7 +48,7 @@ class SettingsViewModelTest {
 
     private fun test(body: suspend TestScope.() -> Unit) = runTest(mainDispatcherRule.testDispatcher) { body() }
 
-    private fun TestScope.screen() = SettingsViewModel(account, couples, appLock, auth, billing).also { vm ->
+    private fun TestScope.screen() = SettingsViewModel(account, couples, instant, appLock, auth, billing).also { vm ->
         backgroundScope.launch(UnconfinedTestDispatcher(testScheduler)) { vm.uiState.collect {} }
         advanceUntilIdle()
     }
@@ -68,6 +71,16 @@ class SettingsViewModelTest {
 
         assertThat(vm.uiState.value.email).isEqualTo("alex@example.com")
         assertThat(vm.uiState.value.paired).isTrue()
+    }
+
+    @Test
+    fun `settings uiState reflects the current heat level tier`() = test {
+        val vm = screen()
+        assertThat(vm.uiState.value.tier).isEqualTo(Intensity.DEFAULT)
+
+        act { instant.tier.value = Intensity.HOT }
+
+        assertThat(vm.uiState.value.tier).isEqualTo(Intensity.HOT)
     }
 
     @Test

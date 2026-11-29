@@ -27,6 +27,7 @@ import com.shnapps.couple.core.designsystem.component.GlowButton
 import com.shnapps.couple.core.designsystem.component.GlowButtonStyle
 import com.shnapps.couple.core.designsystem.icon.AfterhoursIcons
 import com.shnapps.couple.core.designsystem.theme.AfterhoursTheme
+import com.shnapps.couple.core.designsystem.theme.ProvideTier
 import com.shnapps.couple.core.ui.AfterhoursSheet
 import com.shnapps.couple.core.ui.ErrorBanner
 import com.shnapps.couple.core.ui.LegalUrls
@@ -55,18 +56,20 @@ fun SettingsScreen(
 ) {
     SecureScreen()
     val state by viewModel.uiState.collectAsStateWithLifecycle()
-    SettingsContent(
-        state = state,
-        routes = routes,
-        actions = SettingsActions(
-            onAskUnpair = viewModel::askUnpair,
-            onKeepPair = viewModel::keepPair,
-            onUnpair = viewModel::unpair,
-            onDismissUnpaired = viewModel::dismissUnpaired,
-            onDismissError = viewModel::dismissError,
-        ),
-        modifier = modifier,
-    )
+    ProvideTier(state.tier) {
+        SettingsContent(
+            state = state,
+            routes = routes,
+            actions = SettingsActions(
+                onAskUnpair = viewModel::askUnpair,
+                onKeepPair = viewModel::keepPair,
+                onUnpair = viewModel::unpair,
+                onDismissUnpaired = viewModel::dismissUnpaired,
+                onDismissError = viewModel::dismissError,
+            ),
+            modifier = modifier,
+        )
+    }
 }
 
 /** Where each row goes. The screen knows the words; the host knows the routes. */

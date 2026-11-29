@@ -6,6 +6,7 @@ import com.shnapps.couple.core.model.AppLockMode
 import com.shnapps.couple.core.security.AppLockManager
 import com.shnapps.couple.core.security.PinHasher
 import com.shnapps.couple.core.testing.FakeAppPreferencesStore
+import com.shnapps.couple.core.testing.FakeInstantPlayRepository
 import com.shnapps.couple.core.testing.MainDispatcherRule
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.launch
@@ -32,10 +33,11 @@ class AppLockSettingsViewModelTest {
 
     private val store = FakeAppPreferencesStore()
     private val manager = AppLockManager(store, PinHasher(), FakeClock())
+    private val instant = FakeInstantPlayRepository()
 
     private fun test(body: suspend TestScope.() -> Unit) = runTest(mainDispatcherRule.testDispatcher) { body() }
 
-    private fun TestScope.screen() = AppLockSettingsViewModel(manager).also { vm ->
+    private fun TestScope.screen() = AppLockSettingsViewModel(manager, instant).also { vm ->
         backgroundScope.launch(UnconfinedTestDispatcher(testScheduler)) { vm.uiState.collect {} }
         advanceUntilIdle()
     }
@@ -51,7 +53,7 @@ class AppLockSettingsViewModelTest {
     fun `it says nothing about the lock until the store has said`() = test {
         // Never a guess on the first frame (D-027): a screen that drew "off" for a lock that is on
         // would offer to turn on something already running.
-        val vm = AppLockSettingsViewModel(manager)
+        val vm = AppLockSettingsViewModel(manager, instant)
 
         assertThat(vm.uiState.value.mode).isNull()
     }

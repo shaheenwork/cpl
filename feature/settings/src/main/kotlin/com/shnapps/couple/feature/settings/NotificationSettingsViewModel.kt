@@ -3,7 +3,9 @@ package com.shnapps.couple.feature.settings
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.shnapps.couple.core.common.Outcome
+import com.shnapps.couple.core.data.instant.InstantPlayRepository
 import com.shnapps.couple.core.data.notifications.NotificationsRepository
+import com.shnapps.couple.core.model.Intensity
 import com.shnapps.couple.core.model.NotificationSettings
 import com.shnapps.couple.core.model.QuietHours
 import dagger.hilt.android.lifecycle.HiltViewModel
@@ -18,6 +20,7 @@ import javax.inject.Inject
 
 data class NotificationSettingsUiState(
     val settings: NotificationSettings = NotificationSettings(),
+    val tier: Intensity = Intensity.DEFAULT,
     val busy: Boolean = false,
     val failed: Boolean = false,
 ) {
@@ -34,13 +37,14 @@ data class NotificationSettingsUiState(
 @HiltViewModel
 class NotificationSettingsViewModel @Inject constructor(
     private val notifications: NotificationsRepository,
+    private val instant: InstantPlayRepository,
 ) : ViewModel() {
 
     private val local = MutableStateFlow(NotificationSettingsUiState())
 
     val uiState: StateFlow<NotificationSettingsUiState> =
-        combine(local, notifications.settings) { state, settings ->
-            state.copy(settings = settings)
+        combine(local, notifications.settings, instant.tier) { state, settings, tier ->
+            state.copy(settings = settings, tier = tier)
         }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MS), NotificationSettingsUiState())
 
     fun setEnabled(enabled: Boolean) = save(uiState.value.settings.copy(enabled = enabled))

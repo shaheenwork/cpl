@@ -4,6 +4,7 @@ import com.google.common.truth.Truth.assertThat
 import com.shnapps.couple.core.common.AppError
 import com.shnapps.couple.core.model.NotificationSettings
 import com.shnapps.couple.core.model.QuietHours
+import com.shnapps.couple.core.testing.FakeInstantPlayRepository
 import com.shnapps.couple.core.testing.FakeNotificationsRepository
 import com.shnapps.couple.core.testing.MainDispatcherRule
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -23,10 +24,11 @@ class NotificationSettingsViewModelTest {
     val mainDispatcherRule = MainDispatcherRule()
 
     private val notifications = FakeNotificationsRepository()
+    private val instant = FakeInstantPlayRepository()
 
     private fun test(body: suspend TestScope.() -> Unit) = runTest(mainDispatcherRule.testDispatcher) { body() }
 
-    private fun TestScope.screen() = NotificationSettingsViewModel(notifications).also { vm ->
+    private fun TestScope.screen() = NotificationSettingsViewModel(notifications, instant).also { vm ->
         backgroundScope.launch(UnconfinedTestDispatcher(testScheduler)) { vm.uiState.collect {} }
         advanceUntilIdle()
     }
