@@ -56,7 +56,7 @@ class StoreSnapshotTest {
         // What nobody pays for, first; then each pack with its price once and its own button.
         composeRule.onNodeWithText("Mild and Flirty").assertIsDisplayed()
         composeRule.onNodeWithText("£3.99").assertIsDisplayed()
-        composeRule.onNodeWithText("Unlock Spicy Pack").assertIsDisplayed()
+        composeRule.onAllNodesWithText("Unlock")[0].assertIsDisplayed()
         composeRule.onNodeWithText("Unlock Everything").performScrollTo().assertIsDisplayed()
         // The way out is the bar's back label, in the same place as on every other screen.
         composeRule.onNodeWithContentDescription("Not now").assertExists()
@@ -106,7 +106,7 @@ class StoreSnapshotTest {
             .assertIsDisplayed()
         // Nobody is sold what they already have: the price is information, with a date, not a button.
         composeRule.onNodeWithText("Open until 14 November, then £3.99").performScrollTo().assertIsDisplayed()
-        assertThat(composeRule.onAllNodesWithText("Unlock Spicy", substring = true).fetchSemanticsNodes()).isEmpty()
+        assertThat(composeRule.onAllNodesWithText("Unlock").fetchSemanticsNodes()).isEmpty()
     }
 
     @Test

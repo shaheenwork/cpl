@@ -19,7 +19,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
@@ -32,6 +36,7 @@ import com.shnapps.couple.core.designsystem.icon.AfterhoursIcons
 import com.shnapps.couple.core.designsystem.theme.AfterhoursTheme
 import com.shnapps.couple.core.designsystem.theme.EyebrowTextStyle
 import com.shnapps.couple.core.designsystem.theme.ProvideTier
+import com.shnapps.couple.core.designsystem.theme.tierColors
 import com.shnapps.couple.core.model.Intensity
 import com.shnapps.couple.core.ui.ErrorBanner
 import com.shnapps.couple.core.ui.FreeRunBanner
@@ -177,6 +182,22 @@ private fun HeroPackCard(
     val brass = AfterhoursTheme.colors.brass
     val openDescription = "Opens " + Intensity.entries.filter { it.level <= pack.level.level }.joinToString(", ") { it.label }
 
+    val description = buildAnnotatedString {
+        append("Unlocks ")
+        withStyle(SpanStyle(color = tierColors(Intensity.EXTREME).onDark, fontWeight = FontWeight.SemiBold)) {
+            append("Extreme")
+        }
+        append(", ")
+        withStyle(SpanStyle(color = tierColors(Intensity.HOT).onDark, fontWeight = FontWeight.SemiBold)) {
+            append("Hot")
+        }
+        append(" & ")
+        withStyle(SpanStyle(color = tierColors(Intensity.SPICY).onDark, fontWeight = FontWeight.SemiBold)) {
+            append("Spicy")
+        }
+        append(" cards across all 7 games. Yours for good.")
+    }
+
     ProvideTier(pack.level) {
         CinematicCard(
             modifier = Modifier
@@ -230,7 +251,7 @@ private fun HeroPackCard(
             }
 
             Text(
-                text = "Unlocks Extreme, Hot & Spicy cards across all 7 games. Yours for good.",
+                text = description,
                 style = MaterialTheme.typography.bodyMedium,
                 color = AfterhoursTheme.colors.textMuted,
             )
@@ -272,10 +293,29 @@ private fun SinglePackCard(
         Intensity.SPICY -> "Spicy Pack"
         else -> "${pack.level.label} Pack"
     }
-    val subtitle = when (pack.level) {
-        Intensity.HOT -> "Unlocks Hot & Spicy cards in all 7 games"
-        Intensity.SPICY -> "Unlocks Spicy cards in all 7 games"
-        else -> "Every ${pack.level.label} card, in all seven games."
+
+    val subtitle = buildAnnotatedString {
+        when (pack.level) {
+            Intensity.HOT -> {
+                append("Unlocks ")
+                withStyle(SpanStyle(color = tierColors(Intensity.HOT).onDark, fontWeight = FontWeight.SemiBold)) {
+                    append("Hot")
+                }
+                append(" & ")
+                withStyle(SpanStyle(color = tierColors(Intensity.SPICY).onDark, fontWeight = FontWeight.SemiBold)) {
+                    append("Spicy")
+                }
+                append(" cards in all 7 games")
+            }
+            Intensity.SPICY -> {
+                append("Unlocks ")
+                withStyle(SpanStyle(color = tierColors(Intensity.SPICY).onDark, fontWeight = FontWeight.SemiBold)) {
+                    append("Spicy")
+                }
+                append(" cards in all 7 games")
+            }
+            else -> append("Every ${pack.level.label} card, in all seven games.")
+        }
     }
 
     ProvideTier(pack.level) {
@@ -341,7 +381,7 @@ private fun SinglePackCard(
                         }
                     }
                     GlowButton(
-                        text = "Unlock ${pack.level.label} Pack",
+                        text = "Unlock",
                         onClick = onBuy,
                         enabled = !busy,
                         leadingIcon = AfterhoursIcons.Spark,
