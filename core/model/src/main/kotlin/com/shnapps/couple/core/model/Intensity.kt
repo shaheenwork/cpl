@@ -14,12 +14,42 @@ package com.shnapps.couple.core.model
  * not promise that everything will be extreme. What a couple is actually shown is still the lower
  * of this and both partners' own limits, decided on the server once they are paired (§3.2).
  */
-enum class Intensity(val level: Int, val label: String) {
-    MILD(1, "Mild"),
-    FLIRTY(2, "Flirty"),
-    SPICY(3, "Spicy"),
-    HOT(4, "Hot"),
-    EXTREME(5, "Extreme"),
+enum class Intensity(
+    val level: Int,
+    val label: String,
+    val heading: String,
+    val subheading: String,
+) {
+    MILD(
+        level = 1,
+        label = "Mild",
+        heading = "Where little moments mean a lot.",
+        subheading = "Gentle, sweet and closer than usual.",
+    ),
+    FLIRTY(
+        level = 2,
+        label = "Flirty",
+        heading = "Let the butterflies do their thing.",
+        subheading = "Playful teasing, lingering looks and irresistible chemistry.",
+    ),
+    SPICY(
+        level = 3,
+        label = "Spicy",
+        heading = "Things are about to get interesting.",
+        subheading = "More tension, more teasing, a little less innocent.",
+    ),
+    HOT(
+        level = 4,
+        label = "Hot",
+        heading = "Forget the world. It's just you two.",
+        subheading = "Deep chemistry, bold moments and no need to rush.",
+    ),
+    EXTREME(
+        level = 5,
+        label = "Extreme",
+        heading = "Beyond the usual. Only if you both want it.",
+        subheading = "The most daring experiences. Mutual comfort, always.",
+    ),
     ;
 
     /** The top two require an explicit "both of us want this" every session (§3.1). */

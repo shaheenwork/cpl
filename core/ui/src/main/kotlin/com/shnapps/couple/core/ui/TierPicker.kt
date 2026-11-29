@@ -35,6 +35,7 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -108,34 +109,64 @@ fun TierPicker(
             }
         }
         HeatBar(selected = selected)
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.spacedBy(spacing.sm),
-            verticalAlignment = Alignment.Top,
+
+        val ownTier = tierColors(selected)
+        val cardShape = MaterialTheme.shapes.medium
+        val animateBorderColor by animateColorAsState(
+            targetValue = ownTier.rim.copy(alpha = 0.45f),
+            animationSpec = decorativeTween(
+                AfterhoursTheme.motion.standard,
+                AfterhoursTheme.reduceMotion,
+                AfterhoursEasing.Standard,
+            ),
+            label = "tierCardBorder",
+        )
+
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(top = spacing.xs)
+                .clip(cardShape)
+                .background(MaterialTheme.colorScheme.surfaceContainerHigh)
+                .border(spacing.hairline, animateBorderColor, cardShape)
+                .padding(spacing.md),
         ) {
-            Text(
-                text = hint(selected),
-                style = TeaseTextStyle,
-                color = AfterhoursTheme.colors.textMuted,
-                modifier = Modifier.weight(1f),
-            )
-            Text(
-                text = selected.label.uppercase(),
-                style = EyebrowTextStyle,
-                color = AfterhoursTheme.tier.onDark,
-                modifier = Modifier.padding(top = spacing.xs),
-            )
+            Column(
+                verticalArrangement = Arrangement.spacedBy(spacing.xs),
+            ) {
+                Box(
+                    modifier = Modifier
+                        .clip(MaterialTheme.shapes.extraSmall)
+                        .background(ownTier.accent.copy(alpha = 0.15f))
+                        .padding(horizontal = spacing.sm, vertical = spacing.xxs),
+                ) {
+                    Text(
+                        text = "${selected.label.uppercase()} · LEVEL ${selected.level}",
+                        style = EyebrowTextStyle.copy(fontSize = 10.sp, letterSpacing = 1.5.sp),
+                        color = ownTier.onDark,
+                    )
+                }
+
+                Text(
+                    text = selected.heading,
+                    style = TeaseTextStyle.copy(
+                        fontWeight = FontWeight.SemiBold,
+                        fontSize = 19.sp,
+                        lineHeight = 25.sp,
+                    ),
+                    color = MaterialTheme.colorScheme.onSurface,
+                )
+                Text(
+                    text = selected.subheading,
+                    style = MaterialTheme.typography.bodyMedium.copy(
+                        fontSize = 14.sp,
+                        lineHeight = 20.sp,
+                    ),
+                    color = AfterhoursTheme.colors.textMuted,
+                )
+            }
         }
     }
-}
-
-/** What a level means, in the voice of the cards written for it. */
-private fun hint(tier: Intensity): String = when (tier) {
-    Intensity.MILD -> "Warm. Nothing you'd blush about."
-    Intensity.FLIRTY -> "A look that lasts a little too long."
-    Intensity.SPICY -> "Now you're blushing."
-    Intensity.HOT -> "Close, warm, and in no hurry."
-    Intensity.EXTREME -> "The furthest this goes. Both of you, or not at all."
 }
 
 @Composable
